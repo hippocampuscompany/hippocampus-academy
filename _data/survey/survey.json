@@ -1,0 +1,28 @@
+{
+  "questions": [
+	  {
+		"heading": "Teacher Skills & Certification",
+		"text": "How would you rate your teachers’ subject knowledge, pedagogy, and classroom management skills?",
+		"type": "radio",
+		"options":[ {"label":"Poor","value":"Poor"}, {"label":"Average","value":"Average"} ]
+	  },
+	  {
+		"heading": "Continuous Professional Development (CPD)",
+		"text": "Does your school have a structured, ongoing teacher training plan that adapts to teacher and student performance?",
+		"type":"radio",
+		"options":[ {"label":"Yes","value":"Yes"}, {"label":"No","value":"No"} ]
+	  },
+	  {
+		"heading": "English Proficiency in Teaching",
+		"text": "Are your teachers fully equipped to deliver English instruction confidently and effectively in the classroom?",
+		"type":"radio",
+		"options":[ {"label":"Yes","value":"Yes"}, {"label":"No","value":"No"} ]
+	  },
+	  {
+		"heading": "Remedial Student Support",
+		"text": "Do you have effective systems in place to identify and support struggling students with remedial classes?",
+		"type":"radio",
+		"options":[ {"label":"Yes","value":"Yes"}, {"label":"No","value":"No"} ]
+	  }
+   ]
+}

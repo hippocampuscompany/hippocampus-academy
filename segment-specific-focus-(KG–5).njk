@@ -1,0 +1,930 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<meta content="" name="keywords">
+<!-- Favicons -->
+<link rel="shortcut icon" href="assets/img/hippocampus.webp" type="image/x-icon">
+<!-- Google Fonts -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>    
+<link rel="preload" href="https://fonts.googleapis.com/css?family=Poppins:100,100i,200,200i,300,300i,400,400i,500,500i,600,600i,700,700i,800,800i,900,900i&display=swap" as="style" onload="this.onload=null;this.rel='stylesheet'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Poppins:100,100i,200,200i,300,300i,400,400i,500,500i,600,600i,700,700i,800,800i,900,900i&display=swap"></noscript>
+<link rel="preload" href="https://fonts.googleapis.com/css?family=Rubik:300,400,500,600,700,800,900,300i,400i,500i,600i,700i,800i,900i&display=swap" as="style" onload="this.onload=null;this.rel='stylesheet'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Rubik:300,400,500,600,700,800,900,300i,400i,500i,600i,700i,800i,900i&display=swap"></noscript>
+<!-- Vendor CSS Files -->
+<link href="../assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
+<link href="../assets/vendor/bootstrap-icons/bootstrap-icons.css" rel="stylesheet">
+<link href="../assets/vendor/glightbox/css/glightbox.min.css" rel="stylesheet">
+<link href="../assets/vendor/swiper/swiper-bundle.min.css" rel="stylesheet">
+<link href="../assets/css/main.css" rel="stylesheet">
+<link rel="stylesheet" href="../assets/css/nice-select.css">
+<link href="../assets/css/custom.css" rel="stylesheet">
+<title>Hippocampus</title>		
+</head>
+<body>
+<!-- ======= Header ======= -->
+<header id="header" class="header d-flex align-items-center">
+<div class="container-fluid container-xl d-flex align-items-center justify-content-between">
+<a href="index.php" class="logo align-items-center">
+<img src="../assets/img/ha_logo.png" class="img-fluid" alt="">
+</a>
+<nav id="navbar" class="navbar mx-auto">
+<ul>
+<li class="fw-bold d-none"><a href="index.php#home"><i class="bi bi-house-door-fill"></i></a></li>
+</ul>
+</nav>
+<div class="icons d-flex align-items-center justify-content-end mt-md-0 mt-2 flex-wrap">
+
+<a href="https://api.whatsapp.com/send?phone=916366968336" class="whatsapp-float mx-1" target="_blank">
+<i class="bi bi-whatsapp"></i>&nbsp; WhatsApp us
+</a>
+
+<style>
+@media (max-width: 786px){
+.whatsapp-float {
+    z-index: 1000;
+    display: block;
+    background-color: #25D366;
+    border-radius: 20px;
+    box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.2);
+    padding: 8px 10px;
+    transition: background-color 0.3s ease;
+    font-size: 14px;
+    color: #fff;
+}
+}
+</style>
+<a href="https://www.facebook.com/hippocampuslearningcentres/" target="_blank" class="animate__animated animate__delay-1s animate__fadeInUp d-md-block d-none"><span class="mbr-iconfont mbr-iconfont-social socicon" style=""><i class="bi bi-facebook"></i></span></a>
+<a href="https://www.instagram.com/hippocampuslearningcentres/" target="_blank" class="animate__animated animate__delay-1s animate__fadeInUp d-md-block d-none"><span class="mbr-iconfont mbr-iconfont-social socicon"><i class="bi bi-instagram"></i></span></a>
+<a href="https://www.youtube.com/@hippocampuslearningcentres7087" target="_blank" class="animate__animated animate__delay-1s animate__fadeInUp d-md-block d-none">
+<span class="mbr-iconfont mbr-iconfont-social socicon"><i class="bi bi-youtube"></i></span>
+</a>
+<a href="https://in.linkedin.com/company/hippocampus-learning-centres" target="_blank" class="animate__animated animate__delay-1s animate__fadeInUp d-md-block d-none">
+<span class="mbr-iconfont mbr-iconfont-social socicon"><i class="bi bi-bi bi-linkedin"></i></span>
+</a>
+</div>	
+<!-- .navbar -->
+<i class="mobile-nav-toggle mobile-nav-show bi bi-list d-none"></i>
+<i class="mobile-nav-toggle mobile-nav-hide d-none bi bi-x" style="color:#4EAFDB"></i>
+</div>
+</header>
+
+<section class="academy-container pt-5 pb-0 position-relative">
+  <div class="container">  
+    <div class="row g-4">
+      <div class="col-md-9 my-auto py-2">
+        <h1 class="fw-normal fw-bold  text-start text-white">Early Learning Programs<br>(KG – Grade5)</h1>
+        <h2 class="text-start text-white mb-2">Tailored programs to build literacy, numeracy, storytelling, phonics, and foundational skills in early learners.</h2>
+      </div>
+ <div class="col-md-3 my-auto pt-2">
+        <img src="{{ '../assets/img/KG-5.png' | url }}" alt="CTA Image" class="cta-image img-fluid1">
+      </div>
+     
+    </div>
+  </div>
+</section>
+<section class="py-5" style="background: linear-gradient(135deg, #ff9966 0%, #ff5e62 100%);">
+  <div class="container">
+
+    <!-- Navigation Buttons -->
+   <div class="text-center mb-4">
+  <div class="d-flex flex-wrap justify-content-center gap-2">
+    <a href="#section1" class="btn btn-light rounded-pill px-4">Foundational Domains (KG–5)</a>
+    <a href="#section2" class="btn btn-light rounded-pill px-4">KBC Pedagogy</a>
+    <a href="#section3" class="btn btn-light rounded-pill px-4">Classroom Implementation</a>
+    <a href="#section4" class="btn btn-light rounded-pill px-4">Learner Engagement & Development</a>
+    <a href="#section5" class="btn btn-light rounded-pill px-4">Continuous Support for Growth</a>
+    <a href="#enquiry" class="btn btn-light rounded-pill px-4" style="background-color:#fcd84e">Enquire Now</a>
+  </div>
+</div>
+</div>
+</section>
+<!-- Subjects Section -->
+<section class="py-5" id="section1" style="background:  linear-gradient(135deg, #f9f9ff, #eef5ff);">
+  <div class="container">
+    <div class="text-center mb-5">
+      <h2 class="fw-bold">Foundational Domains (KG–5)</h2>
+      <p class="text-dark">Nurturing core skills for lifelong learning</p>
+    </div>
+
+    <div class="row g-4">
+      
+      <!-- Literacy & Reading Card -->
+<div class="col-md-4">
+        <div class="bg-white shadow-lg rounded-4 p-4 text-center h-100">
+          <i class="bi bi-book-half icon-purple" style="font-size: 3rem;"></i>
+          <h5 class="mt-3 fw-bold">Literacy & Reading</h5>
+          <p class="text-muted">Strengthening phonics, vocabulary, fluency, and comprehension through structured reading programs.</p>
+        </div>
+      </div>
+      
+      <div class="col-md-4">
+        <div class="bg-white shadow-lg rounded-4 p-4 text-center h-100">
+          <i class="bi bi-123 icon-purple" style="font-size: 3rem;"></i>
+          <h5 class="mt-3 fw-bold">Numeracy & Number Sense</h5>
+          <p class="text-muted">Developing counting, basic operations, patterns, and logical reasoning for strong math foundations.</p>
+        </div>
+      </div>
+
+      <div class="col-md-4">
+        <div class="bg-white shadow-lg rounded-4 p-4 text-center h-100">
+          <i class="bi bi-palette icon-purple" style="font-size: 3rem;"></i>
+          <h5 class="mt-3 fw-bold">Arts & Creativity</h5>
+          <p class="text-muted">Encouraging imagination, expression, and confidence through art, music, and creative activities.</p>
+        </div>
+      </div>     
+
+      <div class="col-md-4">
+        <div class="bg-white shadow-lg rounded-4 p-4 text-center h-100">
+          <i class="bi bi-pc-display-horizontal icon-purple" style="font-size: 3rem;"></i>
+          <h5 class="mt-3 fw-bold">Digital Learning Foundations</h5>
+          <p class="text-muted">Building early digital literacy and responsible technology use through guided digital activities.</p>
+        </div>
+      </div>
+
+      <div class="col-md-4">
+        <div class="bg-white shadow-lg rounded-4 p-4 text-center h-100">
+          <i class="bi bi-emoji-smile icon-purple" style="font-size: 3rem;"></i>
+          <h5 class="mt-3 fw-bold">Social-Emotional Learning</h5>
+          <p class="text-muted">Nurturing empathy, collaboration, and self-regulation to build confident, balanced learners.</p>
+        </div>
+      </div>
+
+      <div class="col-md-4">
+        <div class="bg-white shadow-lg rounded-4 p-4 text-center h-100">
+          <i class="bi bi-people icon-purple" style="font-size: 3rem;"></i>
+          <h5 class="mt-3 fw-bold">Clubs & Holistic Exposure</h5>
+          <p class="text-muted">Expanding learning beyond academics with clubs, assemblies, and cultural programs.</p>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+<!-- Pedagogy Section -->
+<section class="py-5" id="section2">
+  <div class="container">
+    <div class="text-center mb-5">
+      <h2 class="fw-bold ">Our Pedagogical Approach (KBC Pedagogy)</h2>
+      <p class="">The Science & Art of Teaching</p>
+<p class="text-dark mb-0">
+            Every child learns differently, and we design teaching in a way that helps each student <strong>explore, discover, and grow.</strong> 
+            Our approach focuses on <strong>what children learn and how they experience learning</strong>, making every lesson engaging, meaningful, and fun.
+          </p>
+    </div>
+
+    <div class="row g-4">
+
+   
+      <!-- Knowledge -->
+      <div class="col-md-4 text-center">
+        <div class="bg-white shadow-lg rounded-4 p-4 h-100">
+<i class="bi bi-book icon-purple mx-auto" style="font-size: 3rem;"></i>
+          <h5 class="fw-bold mb-3">Knowledge</h5>
+          <p class="text-muted">Teaching core concepts, facts, and principles needed for lifelong learning.</p>
+        </div>
+      </div>
+
+      <!-- Behaviours -->
+      <div class="col-md-4 text-center">
+        <div class="bg-white shadow-lg rounded-4 p-4 h-100">
+<i class="bi bi-people icon-purple me-2" style="font-size: 3rem;"></i>
+          <h5 class="fw-bold mb-3">Behaviours</h5>
+          <p class="text-muted">Building caring, creative, collaborative, and culturally aware learners who engage meaningfully with their community.</p>
+        </div>
+      </div>
+
+      <!-- Competencies -->
+      <div class="col-md-4 text-center">
+        <div class="bg-white shadow-lg rounded-4 p-4 h-100">
+<i class="bi bi-lightbulb icon-purple me-2" style="font-size: 3rem;"></i>
+          <h5 class="fw-bold mb-3">Competencies</h5>
+          <p class="text-muted">Preparing children with scientific inquiry, critical thinking, and digital intelligence to face future challenges.</p>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- Classroom Implementation Section -->
+<section class="py-5" id="section3" style="background: linear-gradient(135deg, #fadb558c 0%, #fadb55 100%);">
+  <div class="container">
+    <div class="text-center mb-5">
+      <h2 class="fw-bold">Classroom Implementation</h2>
+      <p class="">Bringing Lessons to Life</p>
+    </div>
+
+    <div class="row g-4">
+      
+      <!-- Structured Lessons -->
+      <div class="col-md-4 text-center">
+        <div class="bg-white shadow-lg rounded-4 p-4 h-100">
+<i class="bi bi-journal-check icon-purple me-2" style="font-size: 3rem;"></i>
+          <h5 class="fw-bold mb-3">Structured Lessons</h5>
+          <p class="text-muted">Well-planned lessons integrating literacy, numeracy, storytelling, and play.</p>
+        </div>
+      </div>
+
+      <!-- Play-Based Learning -->
+      <div class="col-md-4 text-center">
+        <div class="bg-white shadow-lg rounded-4 p-4 h-100">
+<i class="bi bi-puzzle icon-purple me-2" style="font-size: 3rem;"></i>
+          <h5 class="fw-bold mb-3">Play-Based Learning</h5>
+          <p class="text-muted">Using activities, manipulatives, and games to make concepts engaging and experiential.</p>
+        </div>
+      </div>
+
+      <!-- Integrated Arts & Co-Curriculars -->
+      <div class="col-md-4 text-center">
+        <div class="bg-white shadow-lg rounded-4 p-4 h-100">
+<i class="bi bi-brush icon-purple me-2" style="font-size: 3rem;"></i>
+          <h5 class="fw-bold mb-3">Integrated Arts & Co-Curriculars</h5>
+          <p class="text-muted">Embedding art, music, and creative programs into the school day for holistic growth.</p>
+        </div>
+      </div>
+
+      <!-- Technology Integration -->
+      <div class="col-md-4 text-center">
+        <div class="bg-white shadow-lg rounded-4 p-4 h-100">
+<i class="bi bi-cpu icon-purple me-2" style="font-size: 3rem;"></i>
+          <h5 class="fw-bold mb-3">Technology Integration</h5>
+          <p class="text-muted">Leveraging age-appropriate digital tools to enhance learning and engagement.</p>
+        </div>
+      </div>
+
+      <!-- Emotional & Behavioural Learning -->
+      <div class="col-md-4 text-center">
+        <div class="bg-white shadow-lg rounded-4 p-4 h-100">
+<i class="bi bi-hand-thumbs-up icon-purple me-2" style="font-size: 3rem;"></i>
+          <h5 class="fw-bold mb-3">Emotional & Behavioural Learning</h5>
+          <p class="text-muted">Dedicated sessions for emotions, behaviour, and life skills.</p>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- Learner Engagement & Development -->
+<section class="py-5" id="section4" style="background: linear-gradient(135deg, #f9f9ff, #eef5ff);">
+  <div class="container">
+    <h2 class="text-center fw-bold mb-5">Learner Engagement & Development</h2>
+    <div class="row g-4">
+
+      <!-- Card 1 -->
+      <div class="col-md-6 col-lg-4">
+        <div class="card h-100 shadow-lg border-0 rounded-4 p-4 text-center">
+          <div class="mb-3">
+            <i class="bi bi-chat-dots icon-purple" style="font-size: 3rem;"></i>
+          </div>
+          <h5 class="fw-semibold mb-3">Confident Communicators</h5>
+          <p class="text-muted small">
+            Children develop strong oral language, expression, and storytelling skills.
+          </p>
+        </div>
+      </div>
+
+      <!-- Card 2 -->
+      <div class="col-md-6 col-lg-4">
+        <div class="card h-100 shadow-lg border-0 rounded-4 p-4 text-center">
+          <div class="mb-3">
+            <i class="bi bi-star icon-purple" style="font-size: 3rem;"></i>
+          </div>
+          <h5 class="fw-semibold mb-3">Active Participation</h5>
+          <p class="text-muted small">
+            Learners engage in clubs, assemblies, and collaborative group work.
+          </p>
+        </div>
+      </div>
+
+      <!-- Card 3 -->
+      <div class="col-md-6 col-lg-4">
+        <div class="card h-100 shadow-lg border-0 rounded-4 p-4 text-center">
+          <div class="mb-3">
+            <i class="fas fa-users fa-2x icon-purple" style="font-size: 3rem;"></i>
+          </div>
+          <h5 class="fw-semibold mb-3">Teamwork & Collaboration</h5>
+          <p class="text-muted small">
+            Encouraging peer learning and cooperative classroom activities.
+          </p>
+        </div>
+      </div>
+
+      <!-- Card 4 -->
+      <div class="col-md-6 col-lg-4">
+        <div class="card h-100 shadow-lg border-0 rounded-4 p-4 text-center">
+          <div class="mb-3">
+            <i class="bi bi-search icon-purple" style="font-size: 3rem;"></i>
+          </div>
+          <h5 class="fw-semibold mb-3">Curiosity & Inquiry</h5>
+          <p class="text-muted small">
+            Stimulating questioning, exploration, and hands-on discovery.
+          </p>
+        </div>
+      </div>
+
+      <!-- Card 5 -->
+      <div class="col-md-6 col-lg-4">
+        <div class="card h-100 shadow-lg border-0 rounded-4 p-4 text-center">
+          <div class="mb-3">
+            <i class="bi bi-emoji-smile icon-purple" style="font-size: 3rem;"></i>
+          </div>
+          <h5 class="fw-semibold mb-3">Emotional Awareness</h5>
+          <p class="text-muted small">
+            Building resilience, empathy, and positive behaviours.
+          </p>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- FontAwesome for icons -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<section class="py-5" id="section5">
+  <div class="container">
+    <h2 class="text-center fw-bold mb-5">Continuous Support for Growth</h2>
+    <div class="row g-4">
+
+      <!-- Card 1 -->
+      <div class="col-md-6 col-lg-4">
+        <div class="card h-100 shadow-lg border-0 rounded-4 text-center p-4 bg-gradient">
+          <div class="icon mb-3">
+            <i class="bi bi-graph-up fs-1 icon-purple"></i>
+          </div>
+          <h5 class="fw-semibold">Regular Assessments</h5>
+          <p class="text-muted">Continuous progress tracking to identify strengths and needs.</p>
+        </div>
+      </div>
+
+      <!-- Card 2 -->
+      <div class="col-md-6 col-lg-4">
+        <div class="card h-100 shadow-lg border-0 rounded-4 text-center p-4 bg-gradient">
+          <div class="icon mb-3">
+            <i class="fas fa-chalkboard-teacher fa-2x icon-purple"></i>
+          </div>
+          <h5 class="fw-semibold">Teacher Guidance</h5>
+          <p class="text-muted">Ongoing training and support for KG–5 educators in pedagogy and classroom strategies.</p>
+        </div>
+      </div>
+
+      <!-- Card 3 -->
+      <div class="col-md-6 col-lg-4">
+        <div class="card h-100 shadow-lg border-0 rounded-4 text-center p-4 bg-gradient">
+          <div class="icon mb-3">
+            <i class="bi bi-person-check fs-1 icon-purple"></i>
+          </div>
+          <h5 class="fw-semibold">Parent Engagement</h5>
+          <p class="text-muted">Involving parents through updates, workshops, and collaborative activities.</p>
+        </div>
+      </div>
+
+      <!-- Card 4 -->
+      <div class="col-md-6 col-lg-4">
+        <div class="card h-100 shadow-lg border-0 rounded-4 text-center p-4 bg-gradient">
+          <div class="icon mb-3">
+            <i class="bi bi-mic fs-1 icon-purple"></i>
+          </div>
+          <h5 class="fw-semibold">Community & Cultural Exposure</h5>
+          <p class="text-muted">Celebrating culture, diversity, and community engagement through special programs.</p>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+<section class="py-5" id="enquiry" style="background: linear-gradient(135deg, #f0f4f8, #e0f7fa);">
+  <div class="container">
+    <div class="row justify-content-center">
+      <div class="col-lg-7 col-md-9">
+        <div class="card shadow-lg border-0 rounded-4 p-4 p-md-5">
+          <div class="text-center mb-4">
+            <h2 class="fw-bold" style="color:#5c3f9e;">Ready to strengthen your school’s KG–5 learning foundation?</h2>
+            <p class="text-muted">Fill out the form below, and our team will help you get started.</p>
+          </div>
+
+          <form class="row g-4" id="teacherenroll_form"  autocomplete="off">
+
+            <!-- School Details -->
+            <div class="form-group col-12 form-floating">
+              <input type="text" class="form-control rounded-pill border-2 border-primary" id="school_name" name="school_name" placeholder="Your School Name" required>
+              <label for="school_name">Your School Name</label>
+            </div>
+            <div class="form-group col-12 form-floating">
+              <input type="url" class="form-control rounded-pill border-2 border-primary" id="school_url" name="school_url" placeholder="School Website URL">
+              <label for="school_url">School Website URL</label>
+            </div>
+            <div class="form-group col-12 form-floating">
+              <input type="text" class="form-control rounded-pill border-2 border-primary" id="school_location" name="school_location" placeholder="School Location" required>
+              <label for="school_location">School Location</label>
+            </div>
+
+            <!-- Personal Details -->
+            <div class="form-group col-12 form-floating">
+              <input type="text" class="form-control rounded-pill border-2 border-primary" id="name" name="name" placeholder="Your Name" required>
+              <label for="name">Your Name</label>
+            </div>
+            <div class="form-group col-12 form-floating">
+              <input type="email" class="form-control rounded-pill border-2 border-primary" id="email" name="email" placeholder="Your Email ID" required>
+              <label for="email">Your Email ID</label>
+            </div>
+            <div class="form-group col-12 form-floating">
+              <input type="tel" class="form-control rounded-pill border-2 border-primary" id="mobile" name="mobile" placeholder="Your Mobile No." required>
+              <label for="mobile">Your Mobile No.</label>
+            </div>
+
+            <!-- Submit Button -->
+            <div class="col-12 text-center mt-3">
+              <button type="submit" class="btn-hippo" id="teacherenroll_form_btn">Submit</button>
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
+.form-floating>.form-control, .form-floating>.form-control-plaintext {
+    padding: 1rem 1.75rem;
+}
+.form-floating>label {
+   
+    padding: 1rem 1.75rem;
+   
+}
+  /* Input focus effect */
+  .form-control:focus {
+    box-shadow: 0 0 10px rgba(92, 63, 158, 0.3);
+    border-color: #5c3f9e;
+  }
+
+.teachers-btn{
+border:1px solid #5c3f9e;
+}
+  /* Teachers count button effect */
+  .teachers-btn input:checked + * {
+    background-color: #5c3f9e !important;
+    color: #fff !important;
+    border-color: #5c3f9e !important;
+  }
+
+  /* Hover effect for buttons */
+  .teachers-btn:hover {
+    background-color: #5c3f9e;
+    color: #fff;
+    cursor: pointer;
+  }
+.teachers-btn.active {
+    background-color: #5c3f9e;
+    color: #fff;
+    cursor: pointer;
+  }
+</style>
+
+<script>
+  // Show selected button visually
+  const buttons = document.querySelectorAll('.teachers-btn');
+  buttons.forEach(btn => {
+    btn.addEventListener('click', () => {
+      buttons.forEach(b => b.classList.remove('active'));
+      btn.classList.add('active');
+    });
+  });
+</script>
+
+
+ <section class="py-5 d-none bg-light">
+  <div class="container ">
+     <!-- Grid -->
+    <div class="row g-4">
+
+      <!-- Subjects -->
+      <div class="col-lg-6">
+        <div class="card h-100 shadow border-0 rounded-4 p-4 gradient-card">
+          <div class="d-flex align-items-center mb-3">
+            <div class="icon-box me-3"><i class="bi bi-journal-text fs-3 text-white"></i></div>
+            <h4 class="mb-0 text-white">Core Academic Subjects</h4>
+          </div>
+          <ul class="text-white small">
+            <li><b>English</b> – Literature, Grammar, Writing, Comprehension</li>
+            <li><b>Second Language</b> – Hindi / Kannada / Tamil / Telugu / Sanskrit / French</li>
+            <li><b>Mathematics</b> – Arithmetic, Algebra, Geometry, Trigonometry</li>
+            <li><b>Science</b> – Classes 5–7: General, Classes 8–9: Physics, Chemistry, Biology</li>
+            <li><b>Social Studies</b> – History, Geography, Civics</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Skill & Creative -->
+      <div class="col-lg-6">
+        <div class="card h-100 shadow border-0 rounded-4 p-4 gradient-card-2">
+          <div class="d-flex align-items-center mb-3">
+            <div class="icon-box me-3"><i class="bi bi-palette fs-3 text-white"></i></div>
+            <h4 class="mb-0 text-white">Skill & Creative Subjects</h4>
+          </div>
+          <ul class="text-white small">
+            <li>Computer Science / IT – Coding, Digital Literacy</li>
+            <li>Art & Craft – Drawing, Painting, Creative Arts</li>
+            <li>Music / Dance / Theatre – Classical, Western, Vocal, Instrumental</li>
+            <li>Physical Education & Yoga – Fitness, Sports, Health</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Value & Developmental -->
+      <div class="col-lg-6">
+        <div class="card h-100 shadow border-0 rounded-4 p-4 gradient-card-3">
+          <div class="d-flex align-items-center mb-3">
+            <div class="icon-box me-3"><i class="bi bi-heart fs-3 text-white"></i></div>
+            <h4 class="mb-0 text-white">Value & Developmental Subjects</h4>
+          </div>
+          <ul class="text-white small">
+            <li>Moral Science / Value Education – Ethics, Personality</li>
+            <li>Environmental Studies (EVS) – Till Class 5</li>
+            <li>General Knowledge (GK) / Current Affairs</li>
+          </ul>
+        </div>
+      </div>
+
+   <!-- Pedagogy -->
+      <div class="col-lg-6">
+        <div class="card h-100 shadow border-0 rounded-4 p-4 gradient-card-4">
+          <div class="d-flex align-items-center mb-3">
+            <div class="icon-box me-3"><i class="bi bi-mortarboard fs-3 text-white"></i></div>
+            <h4 class="mb-0 text-white">Pedagogy</h4>
+          </div>
+          <p class="text-white small">
+            Science & art of teaching: learning theories, teaching methods, student needs, assessment strategies, and effective learning environments.
+          </p>
+          <ul class="text-white small">
+            <li>Learning Theories & Teaching Styles</li>
+            <li>Assessment & Feedback</li>
+            <li>Blending Content + Learner Needs</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Classroom Practice -->
+      <div class="col-lg-6">
+        <div class="card h-100 shadow border-0 rounded-4 p-4 gradient-card-5">
+          <div class="d-flex align-items-center mb-3">
+            <div class="icon-box me-3"><i class="bi bi-easel3 fs-3 text-white"></i></div>
+            <h4 class="mb-0 text-white">Classroom Practice</h4>
+          </div>
+          <ul class="text-white small">
+            <li>Lesson Planning & Bloom’s Taxonomy</li>
+            <li>Subject Pedagogy Training</li>
+            <li>Classroom Management & Inclusive Teaching</li>
+            <li>Use of Teaching Aids & ICT</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Interview -->
+      <div class="col-lg-6">
+        <div class="card h-100 shadow border-0 rounded-4 p-4 gradient-card-6">
+          <div class="d-flex align-items-center mb-3">
+            <div class="icon-box me-3"><i class="bi bi-person-badge fs-3 text-white"></i></div>
+            <h4 class="mb-0 text-white">Interview Training</h4>
+          </div>
+          <ul class="text-white small">
+            <li>Interview Preparation & Mock Drills</li>
+            <li>Personal Branding & Self-Intro</li>
+            <li>Communication & Body Language</li>
+            <li>Handling Questions & Building Rapport</li>
+            <li>Closing with Confidence</li>
+          </ul>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+</main>
+
+
+<section class="page-footer py-5" style="background-color: #fcd84e;">
+  <div class="container">
+    <div class="row content mbr-white">
+
+      <!-- Logo & Links -->
+      <div class="col-md-4 col-sm-12 foot-logo text-md-start text-center">
+        <div class="mb-3 img-logo">
+          <img src="{{ '../assets/img/hippo-logo.png' | url }}" alt="Hippo Logo" style="height: 6rem; width: auto;">
+        </div>
+        <p class="mbr-text mbr-fonts-style mbr-links-column display-7">
+          <a href="https://play.google.com/store/apps/details?id=com.edmatix.parent.hlc&hl=en-IN" class="text-primary d-block" target="_blank">Hippocampus Parent App</a>
+<a href="https://hippocampus.in/hippocampus-main/our-schools/" target="_blank" class="text-primary d-block">Schools</a>
+<a href="https://hippocampus.in/hippocampus-main/about/" target="_blank" class="text-primary d-block">About Us</a>
+<a href="https://hippocampus.in/hippocampus-main/blogs/" target="_blank" class="text-primary d-block">Blogs</a>
+        </p>
+      </div>
+
+      <!-- Address & Contact -->
+      <div class="col-md-4 col-sm-12 mt-4 mt-md-0">
+        <p class="foot-title fw-bold mb-2" style="color: #351c75;">Address</p>
+        <p class="foot-text" style="color: #351c75;">
+          525, 16th Main Rd, Koramangala 3 Block,<br>
+          Koramangala, Bengaluru, Karnataka 560034
+        </p>
+        <p class="foot-title fw-bold mb-2 mt-4" style="color: #351c75;">Contacts</p>
+        <p class="foot-text" style="color: #351c75;">
+          Email: support@hippocampus.in<br>
+          Phone: +91 63669 68336
+        </p>
+      </div>
+
+      <!-- Newsletter & Social -->
+      <div class="col-md-4 col-sm-12 mt-4 mt-md-0">    
+        <p class="foot-title fw-bold mb-2" style="color: #351c75;">Connect With Us</p>
+        <div class="d-flex gap-3 social-list">
+          <a href="https://www.facebook.com/hippocampuslearningcentres/" target="_blank" class="text-dark  hover-opacity-100">
+            <i class="bi bi-facebook fs-5" style="color: #351c75;"></i>
+          </a>
+          <a href="https://www.instagram.com/hippocampuslearningcentres/" target="_blank" class="text-dark  hover-opacity-100">
+            <i class="bi bi-instagram fs-5" style="color: #351c75;"></i>
+          </a>
+          <a href="https://www.youtube.com/@hippocampuslearningcentres7087" target="_blank" class="text-dark  hover-opacity-100">
+            <i class="bi bi-youtube fs-5" style="color: #351c75;"></i>
+          </a>
+          <a href="https://in.linkedin.com/company/hippocampus-learning-centres" target="_blank" class="text-dark  hover-opacity-100">
+            <i class="bi bi-linkedin fs-5" style="color: #351c75;"></i>
+          </a>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+<!-- ======= Footer ======= -->
+<section class="footer7 cid-sFGSOnwtIp" once="footers" id="footer7-8"> 
+    <div class="container">
+        <div class="media-container-row text-center text-white">
+            <div class="col-12">
+                <p class="mbr-text mb-0 mbr-fonts-style display-7 animate__animated animate__delay-1s animate__fadeInUp">
+                    © Copyright 2025 Hippocampus Learning Centres Private Limited - All Rights Reserved
+                </p>
+            </div>
+        </div>
+    </div>
+</section>
+      <!-- End Footer -->
+
+
+	
+      <!-- End Footer -->
+      <a href="#" class="scroll-top d-flex align-items-center justify-content-center"><i class="bi bi-arrow-up-short"></i></a>
+     
+<!---new loader--->
+<div id="loading" style="display:none;">
+<div class="loader"></div>
+</div>
+<!---new loader--->
+<!-- Vendor JS Files -->
+<script src="{{ '../assets/vendor/bootstrap/js/bootstrap.bundle.min.js' | url }}"></script>
+      <script src="{{ '../assets/vendor/aos/aos.js' | url }}"></script>
+      <script src="{{ '../assets/vendor/glightbox/js/glightbox.min.js' | url }}"></script>
+      <script src="{{ '../assets/vendor/swiper/swiper-bundle.min.js' | url }}"></script>
+      <script src="{{ '../assets/vendor/isotope-layout/isotope.pkgd.min.js' | url }}"></script>
+     <script src="https://ajax.googleapis.com/ajax/libs/jquery/2.1.3/jquery.min.js"></script>
+	 <script src="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/owl.carousel.min.js"></script>
+	   <!-- Template Main JS File -->
+      <script src="{{ '../assets/js/main.js' | url }}"></script>
+	  
+	  
+	  
+	  <link rel="stylesheet" href="//cdnjs.cloudflare.com/ajax/libs/jquery.bootstrapvalidator/0.5.2/css/bootstrapValidator.min.css"/>
+	 <script type="text/javascript" src="//cdnjs.cloudflare.com/ajax/libs/jquery.bootstrapvalidator/0.5.2/js/bootstrapValidator.min.js"></script>
+	  
+<script>
+  // For client-swiper (autoplay scrolling logos etc.)
+  const clientSwiper = new Swiper('.client-swiper', {
+    spaceBetween: 20,
+    loop: true,
+    freeMode: true,
+    speed: 4000,
+    autoplay: {
+      delay: 0,
+      disableOnInteraction: false,
+    },
+    breakpoints: {
+      0: {
+        slidesPerView: 2,
+      },
+      576: {
+        slidesPerView: 3,
+      },
+      768: {
+        slidesPerView: 4,
+      },
+      992: {
+        slidesPerView: 5,
+      },
+      1200: {
+        slidesPerView: 6,
+      },
+    },
+    freeModeMomentum: false,
+    grabCursor: true,
+  });
+</script>
+<script>
+ var swipers = new Swiper(".testimonialSwiper", {
+    effect: "coverflow",
+    grabCursor: true,
+    centeredSlides: true,
+    loop: true,
+	  autoplay: true,
+    slidesPerView: "auto",
+    coverflowEffect: {
+      rotate: 20,
+      stretch: 0,
+      depth: 150,
+      modifier: 2,
+      slideShadows: false,
+    },
+    pagination: {
+      el: ".swiper-pagination",
+      clickable: true,
+    },
+  });
+</script>
+
+<!-- Modal: Teachers Training (Online) -->
+<div class="modal fade" id="modalTrainingOnline" tabindex="-1" aria-hidden="true">
+  <div class="modal-dialog modal-dialog-centered">
+    <div class="modal-content rounded-4 shadow p-4 position-relative border-0" style="max-width: 420px;background-color:#e1e1e1">
+      <div class="offer-badge"><img src="{{ '../assets/img/offer.png' | url }}" width="100px" alt="Special Offer"></div>
+      <button type="button" class="btn-close position-absolute top-0 end-0 m-3" data-bs-dismiss="modal" aria-label="Close"></button>
+      <div class="modal-body p-0 text-center">
+        <h5 class="fw-bold mb-2">Access Online Training</h5>
+        <p class="text-muted small mb-4">Join LNS+ recorded workshops and enhance your teaching skills today.</p>
+        <form class="px-3">
+          <input type="text" class="form-control rounded-pill mb-2" placeholder="Your Name" required>
+          <input type="email" class="form-control rounded-pill mb-2" placeholder="Your Email" required>
+          <input type="tel" class="form-control rounded-pill mb-2" placeholder="Your Mobile" required>
+          <input type="text" class="form-control rounded-pill mb-2" placeholder="School Name">
+          <textarea class="form-control rounded-3 mb-2" rows="2" placeholder="Your Interest / Query"></textarea>
+          <select class="form-select rounded-pill mb-3">
+            <option selected disabled>Select a Module</option>
+            <option>English Pedagogy</option>
+            <option>STEM Workshop</option>
+            <option>Assessment Skills</option>
+          </select>
+          <button type="submit" class="btn btn-model w-100 rounded-pill fw-semibold">Sign Up</button>
+        </form>
+      </div>
+    </div>
+  </div>
+</div>
+<!-- Modal: Teachers Training (In-School) -->
+<div class="modal fade" id="modalTrainingSchool" tabindex="-1" aria-hidden="true">
+  <div class="modal-dialog modal-dialog-centered">
+    <div class="modal-content rounded-4 shadow p-4 position-relative border-0" style="max-width: 420px;background-color:#e1e1e1">
+      <div class="offer-badge"><img src="{{ '../assets/img/offer.png' | url }}" width="100px" alt="Special Offer"></div>
+      <button type="button" class="btn-close position-absolute top-0 end-0 m-3" data-bs-dismiss="modal" aria-label="Close"></button>
+      <div class="modal-body p-0 text-center">
+        <h5 class="fw-bold mb-2">On-Site Teacher Mentoring</h5>
+        <p class="text-muted small mb-4">Empower your teachers with hands-on training right at your school campus.</p>
+        <form class="px-3">
+          <input type="text" class="form-control rounded-pill mb-2" placeholder="Your Name" required>
+          <input type="email" class="form-control rounded-pill mb-2" placeholder="Your Email" required>
+          <input type="tel" class="form-control rounded-pill mb-2" placeholder="Your Mobile" required>
+          <input type="text" class="form-control rounded-pill mb-2" placeholder="School Name">
+          <textarea class="form-control rounded-3 mb-2" rows="2" placeholder="Your Requirement"></textarea>
+          <select class="form-select rounded-pill mb-3">
+            <option selected disabled>Select Service</option>
+            <option>1-Day Workshop</option>
+            <option>Monthly Mentorship</option>
+            <option>Annual Plan</option>
+          </select>
+          <button type="submit" class="btn btn-model w-100 rounded-pill fw-semibold">Talk to Expert</button>
+        </form>
+      </div>
+    </div>
+  </div>
+</div>
+<!-- Modal: Students Courses (Online) -->
+<div class="modal fade" id="modalStudentCourses" tabindex="-1" aria-hidden="true">
+  <div class="modal-dialog modal-dialog-centered">
+    <div class="modal-content rounded-4 shadow p-4 position-relative border-0" style="max-width: 420px;background-color:#e1e1e1">
+      <div class="offer-badge"><img src="{{ '../assets/img/offer.png' | url }}" width="100px" alt="Special Offer"></div>
+      <button type="button" class="btn-close position-absolute top-0 end-0 m-3" data-bs-dismiss="modal" aria-label="Close"></button>
+      <div class="modal-body p-0 text-center">
+        <h5 class="fw-bold mb-2">Enroll in Student Courses</h5>
+        <p class="text-muted small mb-4">Interactive online classes in STEM, English, and Logical Reasoning for Grades 1–6.</p>
+        <form class="px-3">
+          <input type="text" class="form-control rounded-pill mb-2" placeholder="Parent's Name" required>
+          <input type="email" class="form-control rounded-pill mb-2" placeholder="Email ID" required>
+          <input type="tel" class="form-control rounded-pill mb-2" placeholder="Contact Number" required>
+          <input type="text" class="form-control rounded-pill mb-2" placeholder="Student Name & Grade">
+          <textarea class="form-control rounded-3 mb-2" rows="2" placeholder="Subject of Interest"></textarea>
+          <select class="form-select rounded-pill mb-3">
+            <option selected disabled>Select a Course</option>
+            <option>STEM Kit + Online</option>
+            <option>English Fluency</option>
+            <option>Logic Booster</option>
+          </select>
+          <button type="submit" class="btn btn-model w-100 rounded-pill fw-semibold">Enroll Now</button>
+        </form>
+      </div>
+    </div>
+  </div>
+</div>
+<!-- Modal: Strategies for Schools (Online) -->
+<div class="modal fade" id="modalStrategies" tabindex="-1" aria-hidden="true">
+  <div class="modal-dialog modal-dialog-centered">
+    <div class="modal-content rounded-4 shadow p-4 position-relative border-0" style="max-width: 420px;background-color:#e1e1e1">
+      <div class="offer-badge"><img src="{{ '../assets/img/offer.png' | url }}" width="100px" alt="Special Offer"></div>
+      <button type="button" class="btn-close position-absolute top-0 end-0 m-3" data-bs-dismiss="modal" aria-label="Close"></button>
+      <div class="modal-body p-0 text-center">
+        <h5 class="fw-bold mb-2">Strategic Planning Support</h5>
+        <p class="text-muted small mb-4">Custom strategies for academic growth, assessments, and operations management.</p>
+        <form class="px-3">
+          <input type="text" class="form-control rounded-pill mb-2" placeholder="Your Name" required>
+          <input type="email" class="form-control rounded-pill mb-2" placeholder="Your Email" required>
+          <input type="tel" class="form-control rounded-pill mb-2" placeholder="Your Mobile" required>
+          <input type="text" class="form-control rounded-pill mb-2" placeholder="School Name">
+          <textarea class="form-control rounded-3 mb-2" rows="2" placeholder="Mention Specific Support Need"></textarea>
+          <select class="form-select rounded-pill mb-3">
+            <option selected disabled>Select a Strategy</option>
+            <option>Academic Planning</option>
+            <option>School Branding</option>
+            <option>Assessment Strategy</option>
+          </select>
+          <button type="submit" class="btn btn-model w-100 rounded-pill fw-semibold">Enroll Today</button>
+        </form>
+      </div>
+    </div>
+  </div>
+</div>
+<!-- Modal: Booksets for Purchase -->
+<div class="modal fade" id="modalBooksets" tabindex="-1" aria-hidden="true">
+  <div class="modal-dialog modal-dialog-centered">
+    <div class="modal-content rounded-4 shadow p-4 position-relative border-0" style="max-width: 420px;background-color:#e1e1e1">
+      <div class="offer-badge"><img src="{{ '../assets/img/offer.png' | url }}" width="100px" alt="Special Offer"></div>
+      <button type="button" class="btn-close position-absolute top-0 end-0 m-3" data-bs-dismiss="modal" aria-label="Close"></button>
+      <div class="modal-body p-0 text-center">
+        <h5 class="fw-bold mb-2">Order Complete Booksets</h5>
+        <p class="text-muted small mb-4">Get complete academic kits at special prices. Available for all grades.</p>
+        <form class="px-3">
+          <input type="text" class="form-control rounded-pill mb-2" placeholder="Your Name" required>
+          <input type="email" class="form-control rounded-pill mb-2" placeholder="Your Email" required>
+          <input type="tel" class="form-control rounded-pill mb-2" placeholder="Contact Number" required>
+          <input type="text" class="form-control rounded-pill mb-2" placeholder="School Name">
+          <textarea class="form-control rounded-3 mb-2" rows="2" placeholder="Subjects / Grades Required"></textarea>
+          <select class="form-select rounded-pill mb-3">
+            <option selected disabled>Select Bookset</option>
+            <option>Grade 1–3 Kit</option>
+            <option>Grade 4–6 Kit</option>
+            <option>Customized Bundle</option>
+          </select>
+          <button type="submit" class="btn btn-model w-100 rounded-pill fw-semibold">Buy Now</button>
+        </form>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- PDF Download Modal -->
+<div class="modal fade" id="pdfPromoModal" tabindex="-1" aria-hidden="true">
+  <div class="modal-dialog modal-dialog-centered">
+    <div class="modal-content pdf-modal-content">
+      
+      <!-- Close Button -->
+      <button type="button" class="btn-close position-absolute top-0 end-0 m-3" data-bs-dismiss="modal" aria-label="Close"></button>
+
+      <!-- Icon Circle -->
+      <div class="pdf-modal-icon">
+        <i class="bi bi-file-earmark-arrow-down-fill"></i>
+      </div>
+
+      <div class="modal-body">
+        <h5 class="pdf-modal-title">C-TIES Program</h5>
+        <p class="pdf-modal-subtext text-white">
+          Schools struggling with undertrained English teachers which then hinder students' grades and skill development.
+        </p>
+
+        <a href="{{ '../assets/img/C_TIES.pdf' | url }}" target="_blank" class="pdf-download-btn">
+          DOWNLOAD PDF <i class="bi bi-download ms-1"></i>
+        </a>
+      </div>
+    </div>
+  </div>
+</div>
+
+<script src="{{ '../assets/js/teacherenroll.js' | url }}" defer></script>
+<script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+
+
+

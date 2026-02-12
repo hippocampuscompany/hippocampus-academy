@@ -1,0 +1,1440 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<meta content="" name="keywords">
+<!-- Favicons -->
+<link rel="shortcut icon" href="assets/img/hippocampus.webp" type="image/x-icon"> 
+<!-- Google Fonts -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>    
+<link rel="preload" href="https://fonts.googleapis.com/css?family=Poppins:100,100i,200,200i,300,300i,400,400i,500,500i,600,600i,700,700i,800,800i,900,900i&display=swap" as="style" onload="this.onload=null;this.rel='stylesheet'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Poppins:100,100i,200,200i,300,300i,400,400i,500,500i,600,600i,700,700i,800,800i,900,900i&display=swap"></noscript>
+<link rel="preload" href="https://fonts.googleapis.com/css?family=Rubik:300,400,500,600,700,800,900,300i,400i,500i,600i,700i,800i,900i&display=swap" as="style" onload="this.onload=null;this.rel='stylesheet'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Rubik:300,400,500,600,700,800,900,300i,400i,500i,600i,700i,800i,900i&display=swap"></noscript>
+<!-- Vendor CSS Files -->
+<link href="assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
+<link href="assets/vendor/bootstrap-icons/bootstrap-icons.css" rel="stylesheet">
+<link href="assets/vendor/glightbox/css/glightbox.min.css" rel="stylesheet">
+<link href="assets/vendor/swiper/swiper-bundle.min.css" rel="stylesheet">
+<link href="assets/css/main.css" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/nice-select.css">
+<link href="assets/css/custom.css" rel="stylesheet">
+<title>Hippocampus</title>		
+</head>
+<body>
+<!-- ======= Header ======= -->
+<header id="header" class="header d-flex align-items-center">
+<div class="container-fluid container-xl d-flex align-items-center justify-content-between">
+<a href="index.php" class="logo align-items-center">
+<img src="assets/img/ha_logo.png" class="img-fluid" alt="">
+</a>
+<nav id="navbar" class="navbar mx-auto">
+<ul>
+<li class="fw-bold d-none"><a href="index.php#home"><i class="bi bi-house-door-fill"></i></a></li>
+</ul>
+</nav>
+<div class="icons d-flex align-items-center justify-content-end mt-md-0 mt-2 flex-wrap">
+
+<a href="https://api.whatsapp.com/send?phone=916366968336" class="whatsapp-float mx-1" target="_blank">
+<i class="bi bi-whatsapp"></i>&nbsp; WhatsApp us
+</a>
+
+
+<a href="https://www.facebook.com/hippocampuslearningcentres/" target="_blank" class="animate__animated animate__delay-1s animate__fadeInUp d-md-block d-none"><span class="mbr-iconfont mbr-iconfont-social socicon" style=""><i class="bi bi-facebook"></i></span></a>
+<a href="https://www.instagram.com/hippocampuslearningcentres/" target="_blank" class="animate__animated animate__delay-1s animate__fadeInUp d-md-block d-none"><span class="mbr-iconfont mbr-iconfont-social socicon"><i class="bi bi-instagram"></i></span></a>
+<a href="https://www.youtube.com/@hippocampuslearningcentres7087" target="_blank" class="animate__animated animate__delay-1s animate__fadeInUp d-md-block d-none">
+<span class="mbr-iconfont mbr-iconfont-social socicon"><i class="bi bi-youtube"></i></span>
+</a>
+<a href="https://in.linkedin.com/company/hippocampus-learning-centres" target="_blank" class="animate__animated animate__delay-1s animate__fadeInUp d-md-block d-none">
+<span class="mbr-iconfont mbr-iconfont-social socicon"><i class="bi bi-bi bi-linkedin"></i></span>
+</a>
+</div>	
+<!-- .navbar -->
+<i class="mobile-nav-toggle mobile-nav-show bi bi-list d-none"></i>
+<i class="mobile-nav-toggle mobile-nav-hide d-none bi bi-x" style="color:#4EAFDB"></i>
+</div>
+</header>
+<section class="academy-container position-relative py-5">
+<div class="container">  
+<div class="row g-4 pt-3">
+<div class="col-md-7 col-lg-7 my-auto">
+<h2 class="fw-normal text-start text-white mb-2">
+{{home.AcademySection.title}}
+</h2>
+<h1 class="fw-bold text-start text-white mb-3 heading-responsive">
+{{home.AcademySection.heading}}
+</h1>
+</div>
+<div class="col-md-5 col-lg-5 my-auto">
+<div class="video-wrapper"><iframe
+  width="100%"
+  height="315"
+  src="https://www.youtube.com/embed/d6IVMS1ojB8&autoplay=1"
+  srcdoc="<style>*{padding:0;margin:0;overflow:hidden}html,body{height:100%}img,span{position:absolute;width:100%;top:0;bottom:0;margin:auto}span{height:1.5em;text-align:center;font:48px/1.5 sans-serif;color:red;text-shadow:0 0 0.5em black}</style><a href=https://www.youtube.com/embed/d6IVMS1ojB8?autoplay=1><img src=https://img.youtube.com/vi/d6IVMS1ojB8/hqdefault.jpg alt='Reimagining Education: Inside Hippocampus's Vision with Founder Umesh Malhotra
+'><span>▶</span></a>"
+  frameborder="0"
+  allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture"
+  allowfullscreen
+  title="Reimagining Education: Inside Hippocampus's Vision with Founder Umesh Malhotra"
+></iframe></div>
+
+<h5 class="text-white text-center pt-3"><i>{{home.AcademySection.description}}</i></h5>
+</div>
+</div>
+</div>
+</section>
+<style>
+.video-wrapper {
+position: relative; 
+}
+
+.video-wrapper::before,
+.video-wrapper::after {
+content: "";
+position: absolute;
+width: 40px;   /* length of lines */
+height: 40px;
+border: 2px solid #fff; /* line color */
+}
+
+.video-wrapper::before {
+top: -10px;
+left: -10px;
+border-right: none;
+border-bottom: none;
+}
+
+.video-wrapper::after {
+bottom: -10px;
+right: -10px;
+border-left: none;
+border-top: none;
+}
+
+/* Responsive heading */
+.heading-responsive {
+font-size: clamp(2rem, 6vw, 4.5rem); 
+line-height: 1.2;
+}
+.academy-container {
+background: linear-gradient(135deg, #5a2ca0, #7b42f6); /* optional bg */
+padding: 60px 0;
+}
+
+@media (max-width: 786px){
+.whatsapp-float {
+    z-index: 1000;
+    display: block;
+    background-color: #25D366;
+    border-radius: 20px;
+    box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.2);
+    padding: 8px 10px;
+    transition: background-color 0.3s ease;
+    font-size: 14px;
+    color: #fff;
+}
+}
+
+</style>
+<style>
+  .challenge-card .teacherdevefficiencyicon{
+		cursor:pointer;
+  }
+.nice-select .list {
+    color: #000;
+}
+</style>
+<section  class="video5 cid-tLziB9VHrw" id="video5-0" style="background-color:#6c49a60f">
+
+
+
+
+<div class="container">
+
+
+<!-- Survey Section -->
+<div class="row align-items-center justify-content-center mb-5">
+  <div class="col-12 col-lg-10 text-center">
+    <div class="survey-container position-relative">
+      <button class="survey-button d-none d-md-inline-block" onclick="takeSurveyFun()">Take Survey</button>
+    </div>
+    <!-- Mobile Button (outside background) -->
+    <button class="survey-button mt-3 d-inline-block d-md-none" onclick="takeSurveyFun()">Take Survey</button>
+  </div>
+</div>
+
+
+
+
+<div class="title-wrapper mb-5">
+<h2 class="text-center pb-4 fw-semibold">{{home.academyAbout.heading}}</h2>
+</div>
+<div class="row align-items-center">
+<div class="col-12 col-lg-5">
+<div class="video-wrapper"><iframe
+  width="100%"
+  height="315"
+  src="https://www.youtube.com/embed/tLIljFSup1M8&autoplay=1"
+  srcdoc="<style>*{padding:0;margin:0;overflow:hidden}html,body{height:100%}img,span{position:absolute;width:100%;top:0;bottom:0;margin:auto}span{height:1.5em;text-align:center;font:48px/1.5 sans-serif;color:red;text-shadow:0 0 0.5em black}</style><a href=https://www.youtube.com/embed/tLIljFSup1M?autoplay=1><img src=https://img.youtube.com/vi/tLIljFSup1M/hqdefault.jpg alt='Reimagining Education: Inside Hippocampus's Vision with Founder Umesh Malhotra
+'><span>▶</span></a>"
+  frameborder="0"
+  allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture"
+  allowfullscreen
+  title="Reimagining Education: Inside Hippocampus's Vision with Founder Umesh Malhotra"
+></iframe></div>
+
+</div>
+<div class="col-12 col-lg-7">
+<div class="text-wrapper">
+
+<h3 class="fw-light" style="color:#000;">{{home.academyAbout.description}}</h3>
+</div>
+</div>
+</div>
+</div>
+</section>
+<section class="cid-method" id="academy-method">
+<div class="container">
+<div class="title-wrapper mb-3">
+<h4 class="text-center pb-4 fw-semibold text-purple">Our 4D Method of Transforming Your School</h4>
+</div>
+
+<div class="row g-4 align-items-stretch">
+<!-- Card 1: Diagnose -->
+<div class="col-lg-3 col-md-6">
+<div class="wrap animate pop border-gold">
+<div class="overlay bg-purple">
+<div class="overlay-content animate slide-left delay-2 border-gold">
+<h1 class="animate slide-left pop delay-4 text-white">Diagnose</h1>
+<p class="animate slide-left pop delay-5 text-light">Diagnose the problem at your school</p>
+</div>
+<div class="image-content animate slide delay-5"></div>
+</div>
+<div class="text">
+<p>We assess current teaching methods, infrastructure, and learning outcomes to identify areas of
+improvement.</p>
+<p>This helps us create a clear roadmap for transformation.</p>
+</div>
+</div>
+</div>
+
+<!-- Card 2: Design -->
+<div class="col-lg-3 col-md-6">
+<div class="wrap animate pop border-gold">
+<div class="overlay bg-red">
+<div class="overlay-content animate slide-left delay-2 border-gold">
+<h1 class="animate slide-left pop delay-4 text-white">Design</h1>
+<p class="animate slide-left pop delay-5 text-light">Design a bespoke solution for your school</p>
+</div>
+<div class="image-content animate slide delay-5"></div>
+</div>
+<div class="text">
+<p>We co-create customized strategies that suit the school’s unique strengths and requirements.</p>
+<p>From curriculum to classroom design, every detail is planned.</p>
+</div>
+</div>
+</div>
+
+<!-- Card 3: Deliver -->
+<div class="col-lg-3 col-md-6">
+<div class="wrap animate pop border-gold">
+<div class="overlay bg-gold">
+<div class="overlay-content animate slide-left delay-2 border-gold">
+<h1 class="animate slide-left pop delay-4 text-white">Deliver</h1>
+<p class="animate slide-left pop delay-5 text-white">Deliver training, programs, material</p>
+</div>
+<div class="image-content animate slide delay-5"></div>
+</div>
+<div class="text">
+<p>Our expert team delivers teacher training, classroom solutions, and student engagement tools.</p>
+<p>Implementation is smooth, practical, and impactful.</p>
+</div>
+</div>
+</div>
+
+<!-- Card 4: Drive -->
+<div class="col-lg-3 col-md-6">
+<div class="wrap animate pop border-gold">
+<div class="overlay bg-purple">
+<div class="overlay-content animate slide-left delay-2 border-gold">
+<h1 class="animate slide-left pop delay-4 text-white">Drive</h1>
+<p class="animate slide-left pop delay-5 text-light">Drive the change by constantly monitoring progress and taking necessary action</p>
+</div>
+<div class="image-content animate slide delay-5"></div>
+</div>
+<div class="text">
+<p>We ensure schools continue their journey of excellence with regular follow-ups and support.</p>
+<p>Progress is measured, tracked, and improved consistently.</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+
+
+<!-- Contact Us Form starts -->
+<section class="ptb-100 school-challenges py-5 "  style="background-color:#674ea7;position: relative;overflow: visible !important;" >
+
+<div class="container">			
+
+
+<div class="text-center mb-5">
+<h4 class="fw-semibold text-white">Connect With Us</h4>
+</div>
+
+
+<div class="row">
+<div class="col-md-12 col-lg-12 col-xl-12 col-sm-12">
+
+
+<form  method="post" role="form" class="php-email-form" id="contactus_form"  autocomplete="off">
+<div class="row justify-content-center text-align-center">
+<div class="col-lg-4 col-12 mb-4">
+<div class="form-group mb-3" id="requirement_div">
+<select name="requirement_niceselect" id="requirement_niceselect" class="form-control">
+    <option value="">-Your Requirement*-</option>
+	<option value="Teacher Development & Efficiency">Teacher Development & Efficiency</option>
+	<option value="Student Learning Outcomes">Student Learning Outcomes</option>
+	<option value="Academic Excellence & Results">Academic Excellence & Results</option>
+	<option value="Digital & Innovative Pedagogy">Digital & Innovative Pedagogy</option>
+	<option value="Whole-School Improvement">Whole-School Improvement</option>
+	<option value="Segment-Specific Focus (KG–5)">Segment-Specific Focus (KG–5)</option>
+	<option value="Segment-Specific Focus (6–10)">Segment-Specific Focus (6–10)</option>
+  </select>
+  
+  <input type="hidden" name="requirement" id="requirement">
+  
+	
+  
+</div>
+</div>
+</div>
+<div class="row justify-content-center text-align-center">
+
+
+
+<div class="col-lg-6 col-12">
+<div class="form-group mb-3" style="background-color: transparent;border-radius: 15px;color:#fff;">
+<input name="name"  type="text" class="form-control" placeholder="Full Name*" value="" />
+</div>
+</div>
+<div class="col-lg-6 col-12">
+<div class="form-group mb-3" style="background-color: transparent;border-radius: 15px;color:#fff;">
+<input name="mobile" id="contact_phone_mobile" type="text" class="form-control" placeholder="Mobile Number*">
+</div>
+</div>
+<div class="col-lg-6 col-12">
+<div class="form-group mb-3">
+<input name="email" type="text" class="form-control" placeholder="Email Address*" value="" />
+</div>
+</div>
+<div class="col-lg-6 col-12">
+<div class="form-group mb-3">
+<textarea name="comments" id="contact_comments" class="form-control" placeholder="Comments"></textarea>
+</div>
+</div>
+
+
+<div class="col-lg-4 col-12">
+<button class="w-100 btn-hippo" type="submit"  id="contact_form_btn">Submit</button>
+</div>
+</div>
+</form>
+</div>
+</section>
+
+
+<!-- Contact Us Form ends -->
+
+
+
+<!-- ====== School Challenges Section ====== -->
+<section class="school-challenges py-5 bg-light">
+<div class="container">
+<div class="text-center mb-5">
+<h4 class="fw-semibold">7 Specialized Services We Cover For Your School</h4>
+<p class="text-muted">Transforming education with innovative solutions and measurable outcomes</p>
+</div>
+
+<div class="row g-4 justify-content-center">
+
+<!-- Card 1 -->
+<div class="col-md-4">
+<div class="challenge-card h-100 shadow-lg border-0 rounded-3 p-3 text-center">
+
+	<div class="icon-box mb-3 icon-purple teacherdevefficiencyicon">
+		<a href="{{ 'about/' | url }}" target="_blank" class="inline-block">
+			<i class="bi bi-person-badge" style="font-size: 2rem;"></i>
+		</a>
+	</div>
+
+<h5 class="card-title fw-bold pb-3">Teacher Development & Efficiency</h5>
+<p class="text-muted"><strong>Solution:</strong> Regular training & certification, lesson planning support, peer-learning forums, efficiency dashboards</p>
+<hr>
+<p class="outcome"><i class="bi bi-stars blink"></i>
+<strong>Outcome:</strong> Better teacher performance, consistent pedagogy, improved classroom delivery
+</p>
+</div>
+</div>
+
+<!-- Card 2 -->
+<div class="col-md-4">
+<div class="challenge-card h-100 shadow-lg border-0 rounded-3 p-3 text-center">
+<div class="icon-box mb-3 icon-purple">
+<i class="bi bi-graph-up-arrow" style="font-size: 2rem;"></i>
+</div>
+<h5 class="card-title fw-bold pb-3">Student Learning Outcomes</h5>
+<p class="text-muted"><strong>Solution:</strong> Customized learning pathways, diagnostic & benchmark tests, remedial programs, 21st-century curriculum integration</p>
+<hr>
+<p class="outcome"><i class="bi bi-stars blink"></i>
+<strong>Outcome:</strong> Higher student engagement, improved foundational skills, measurable academic progress
+</p>
+</div>
+</div>
+
+<!-- Card 3 -->
+<div class="col-md-4">
+<div class="challenge-card h-100 shadow-lg border-0 rounded-3 p-3 text-center">
+<div class="icon-box mb-3 icon-purple">
+<a href="{{ 'academic-excellence-results/' | url }}" target="_blank" class="inline-block">
+<i class="bi bi-award" style="font-size: 2rem;"></i>
+</a>
+</div>
+<h5 class="card-title fw-bold pb-3">Academic Excellence & Results</h5>
+<p class="text-muted"><strong>Solution:</strong> Outcome-based programs (e.g., Sankalp90), continuous assessment framework, structured improvement modules</p>
+<hr>
+<p class="outcome"><i class="bi bi-stars blink"></i>
+<strong>Outcome:</strong> Improved board exam results, sustained academic growth, school reputation uplift
+</p>
+</div>
+</div>
+
+<!-- Card 4 -->
+<div class="col-md-4">
+<div class="challenge-card h-100 shadow-lg border-0 rounded-3 p-3 text-center">
+<div class="icon-box mb-3 icon-purple">
+<i class="bi bi-laptop" style="font-size: 2rem;"></i>
+</div>
+<h5 class="card-title fw-bold pb-3">Digital & Innovative Pedagogy</h5>
+<p class="text-muted"><strong>Solution:</strong> Blended learning solutions, digital lesson libraries, multimedia classroom aids, AI-powered analytics, modernized teaching methods</p>
+<hr>
+<p class="outcome"><i class="bi bi-stars blink"></i>
+<strong>Outcome:</strong> Higher student engagement, improved foundational skills, measurable academic progress
+</p>
+</div>
+</div>
+
+<!-- Card 5 -->
+<div class="col-md-4">
+<div class="challenge-card h-100 shadow-lg border-0 rounded-3 p-3 text-center">
+<div class="icon-box mb-3 icon-purple">
+<i class="bi bi-building" style="font-size: 2rem;"></i>
+</div>
+<h5 class="card-title fw-bold pb-3">Whole-School Improvement</h5>
+<p class="text-muted"><strong>Solution:</strong> Academic audits, customized 1–3 year improvement roadmaps, parent engagement models, brand positioning support</p>
+<hr>
+<p class="outcome"><i class="bi bi-stars blink"></i>
+<strong>Outcome:</strong> Systematic school transformation, stronger parent trust, improved enrollments & retention
+</p>
+</div>
+</div>
+
+<!-- Card 6 -->
+<div class="col-md-4">
+<div class="challenge-card h-100 shadow-lg border-0 rounded-3 p-3 text-center">
+<div class="icon-box mb-3 icon-purple">
+<a href="{{ 'segment-specific-focus-(KG–5)/' | url }}" target="_blank" class="inline-block">
+<i class="bi bi-book" style="font-size: 2rem;"></i>
+</a>
+</div>
+<h5 class="card-title fw-bold pb-3">Segment-Specific Focus<br>(KG – Grade5)</h5>
+<p class="text-muted"><strong>Solution:</strong> Literacy & numeracy programs, phonics, storytelling, foundational skill-building</p>
+<hr>
+<p class="outcome"><i class="bi bi-stars blink"></i>
+<strong>Outcome:</strong> Strong early learning base, confident young learners, reduced dropouts
+</p>
+</div>
+</div>
+
+<!-- Card 7 -->
+<div class="col-md-4">
+<div class="challenge-card h-100 shadow-lg border-0 rounded-3 p-3 text-center">
+<div class="icon-box mb-3 icon-purple">
+<a href="{{ 'segment-specific-focus-(6–10)/' | url }}" target="_blank" class="inline-block">
+<i class="bi bi-lightbulb" style="font-size: 2rem;"></i>
+</a>
+</div>
+<h5 class="card-title fw-bold pb-3">Segment-Specific Focus<br>(Grades 6–10)</h5>
+<p class="text-muted"><strong>Solution:</strong> Subject mastery programs, exam-readiness, higher-order thinking skill development</p>
+<hr>
+<p class="outcome"><i class="bi bi-stars blink"></i>
+<strong>Outcome:</strong> Stronger board exam outcomes, competitive edge, better higher-education readiness
+</p>
+</div>
+</div>
+
+</div>
+</div>
+</section>
+
+
+<div class="container d-none">  
+<div class="row g-4 justify-content-end">
+<div class="col-md-8 text-end position-relative">
+<img src="assets/img/img10-removebg-preview.png"  class="img-fluid outside-img shadow-img">
+</div></div></div>
+
+
+<section class="academy-section d-none">
+<div class="container">  
+<h2 class="fw-normal text-center">Ready To Get Started With<h2><h1 class="fw-bold text-center mb-5">Hippocampus Academy?</span></h1>
+<div class="row g-4 justify-content-center">
+
+<div class="col-md-6 col-lg-4">
+<div class="academy-card w-100 text-center">
+<div class="academy-icon text-center">
+<img src="assets/img/tutor.png" alt="" class="img-fluid animate__animated animate__delay-1s animate__fadeInUp">
+</div>
+<h4 class="academy-title">Teachers Training (Online)</h4>
+<div class="academy-text">LNS+ Recorded workshops for educators</div>
+
+<div class="academy-bottom">
+<button class="academy-button" data-bs-toggle="modal" data-bs-target="#modalTrainingOnline">Sign Up</button>
+<div class="flip-container">
+<div class="flipper">
+<div class="front"> <img src="assets/img/Green-animated-arrow.gif" alt="CTA Image" width="10" class="img-fluid">&nbsp;520 teachers trained</div>
+<div class="back"><img src="assets/img/Red-animated-arrow-down.gif" alt="CTA Image" width="10" class="img-fluid">&nbsp;Grab todays offer!</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+
+<div class="col-md-6 col-lg-4 d-flex">
+<div class="academy-card w-100">
+<div class="academy-icon"><img src="assets/img/online-learning.png" alt="" class="img-fluid animate__animated animate__delay-1s animate__fadeInUp"></div>
+<h4 class="academy-title">Teachers Training (In-School)</h4>
+<div class="academy-text">On-ground training & mentoring</div>
+
+<div class="academy-bottom">
+<button class="academy-button" data-bs-toggle="modal" data-bs-target="#modalTrainingSchool">Talk to Expert</button>
+<div class="flip-container">
+<div class="flipper">
+<div class="front"><img src="assets/img/Green-animated-arrow.gif" alt="CTA Image" width="10" class="img-fluid">&nbsp;5 sets purchased today</div>
+<div class="back"><img src="assets/img/Red-animated-arrow-down.gif" alt="CTA Image" width="10" class="img-fluid">&nbsp;Today's deal: 10% off</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+
+<div class="col-md-6 col-lg-4 d-flex">
+<div class="academy-card w-100">
+<div class="academy-icon"><img src="assets/img/computer.png" alt="" class="img-fluid animate__animated animate__delay-1s animate__fadeInUp"></div>
+<h4 class="academy-title">Students Courses (Online)</h4>
+<div class="academy-text">English, STEM, Logic etc. (for grades 1–6)</div>
+
+<div class="academy-bottom">
+<button class="academy-button" data-bs-toggle="modal" data-bs-target="#modalStudentCourses">Talk to Expert</button>
+<div class="flip-container">
+<div class="flipper">
+<div class="front"><img src="assets/img/Green-animated-arrow.gif" alt="CTA Image" width="10" class="img-fluid">&nbsp;5 sets purchased today</div>
+<div class="back"><img src="assets/img/Red-animated-arrow-down.gif" alt="CTA Image" width="10" class="img-fluid">&nbsp;Today's deal: 10% off</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+
+<div class="col-md-6 col-lg-4 d-flex">
+<div class="academy-card w-100">
+<div class="academy-icon"><img src="assets/img/strategy.png" alt="" class="img-fluid animate__animated animate__delay-1s animate__fadeInUp"></div>
+<h4 class="academy-title">Strategies for Schools (Online)</h4>
+<div class="academy-text">Implementation support and strategic planning</div>
+
+<div class="academy-bottom">
+<button class="academy-button" data-bs-toggle="modal" data-bs-target="#modalStrategies">Enroll Now</button>
+<div class="flip-container">
+<div class="flipper">
+<div class="front"><img src="assets/img/Green-animated-arrow.gif" alt="CTA Image" width="10" class="img-fluid">&nbsp;16 Stratigies in practice</div>
+<div class="back"><img src="assets/img/Red-animated-arrow-down.gif" alt="CTA Image" width="10" class="img-fluid">&nbsp;Enroll your school today</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+
+<div class="col-md-6 col-lg-4 d-flex">
+<div class="academy-card w-100">
+<div class="academy-icon"><img src="assets/img/books.png" alt="" class="img-fluid animate__animated animate__delay-1s animate__fadeInUp"></div>
+<h4 class="academy-title">Booksets for Purchase</h4>
+<div class="academy-text">Complete academic kits available for purchase</div>
+
+<div class="academy-bottom">
+<button class="academy-button" data-bs-toggle="modal" data-bs-target="#modalBooksets">Buy Now</button>
+<div class="flip-container">
+<div class="flipper">
+<div class="front"><img src="assets/img/Green-animated-arrow.gif" alt="CTA Image" width="10" class="img-fluid">&nbsp;5 sets purchased today</div>
+<div class="back"><img src="assets/img/Red-animated-arrow-down.gif" alt="CTA Image" width="10" class="img-fluid">&nbsp;Today's deal: 10% off</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+
+
+
+</div>
+</div>
+</section>
+
+
+<section class="client-slider-section py-5 mt-4" style="background-color: #fffbfb;">
+<div class="container">
+
+<div class="row g-4">
+<div class="col-md-3 col-lg-3 my-auto">
+<div class="">
+<h3 class="fw-normal text-center py-4">Trusted by <br><span class="fw-bold"> News & Media</span></h3>
+</div>
+</div>
+<div class="col-md-8 col-lg-8 my-auto">
+
+<div class="swiper client-swiper">
+<div class="swiper-wrapper">     
+<div class="swiper-slide"><img src="assets/img/1.png" width="100" alt="Client 1" /></div>
+<div class="swiper-slide"><img src="assets/img/2.png" width="100" alt="Client 2" /></div>
+<div class="swiper-slide"><img src="assets/img/3.png" width="100" alt="Client 3" /></div>
+<div class="swiper-slide"><img src="assets/img/4.png" width="100" alt="Client 4" /></div>
+<div class="swiper-slide"><img src="assets/img/5.png" width="100" alt="Client 5" /></div>
+<div class="swiper-slide"><img src="assets/img/6.png" width="100" alt="Client 6" /></div>   
+<div class="swiper-slide"><img src="assets/img/4.png" width="100" alt="Client 4" /></div>
+<div class="swiper-slide"><img src="assets/img/5.png" width="100" alt="Client 5" /></div>		
+</div>
+</div> 
+</div>
+</div>
+</div>
+</section>
+<section class="impact-section">
+<div class="container">
+<div class="row justify-content-end my-auto">
+<div class="col-md-5 col-lg-4 mt-3">
+<div class="impact-box mt-5">
+<h2>The Hippocampus Academy Impact</h2>
+<ul>
+<li>✓ 100+ Schools Signed</li>
+<li>✓ 2000+ Teachers Trained</li>
+<li>✓ 5000+ Students Enrolled</li>
+<li>✓ 8000+ Books Sold</li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
+<section class="signup-section d-none">
+<div class="container">
+<h2 class="fw-normal text-center mb-5"><span class="fw-bold">Who Should Sign Up?</span></h2>
+<ul class="nav nav-tabs" id="myTab" role="tablist">
+<li class="nav-item" role="presentation">
+<button class="nav-link active" id="schools-tab" data-bs-toggle="tab" data-bs-target="#schools" type="button" role="tab" aria-controls="schools" aria-selected="true">
+<span class="icon-box"><i class="bi bi-building"></i></span> Schools
+</button>
+</li>
+<li class="nav-item" role="presentation">
+<button class="nav-link" id="students-tab" data-bs-toggle="tab" data-bs-target="#students" type="button" role="tab" aria-controls="students" aria-selected="false">
+<span class="icon-box"><i class="bi bi-mortarboard mx-auto"></i></span> Students
+</button>
+</li>
+</ul>
+<div class="tab-content" id="myTabContent">
+<!-- Schools Tab -->
+<div class="tab-pane fade show active" id="schools" role="tabpanel" aria-labelledby="schools-tab">
+
+<div class="table-card">
+<h3 class="table-title">SCHOOLS</h3>
+<table>
+<thead>
+<tr>
+<th>#</th>
+<th>Key Challenges</th>
+<th>Hippocampus Academy Solution</th>
+<th>Your Advantage</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>Schools struggling with undertrained English teachers which then hinder students' grades and skill development.</td>
+<td>C-TIES Program<br><i style="color:red;font-size:20px;cursor:pointer;" class="bi bi-file-earmark-text-fill" data-bs-toggle="modal" data-bs-target="#pdfPromoModal"></i>
+</td>
+<td><ul style="line-height: 1.8;">
+<li><strong>Practical spoken English sessions</strong> focused on real school contexts.</li>
+<li><strong>Strategies</strong> to simplify subject explanations in English.</li>
+<li><strong>Tools and techniques</strong> for interactive classroom engagement.</li>
+<li><strong>Confidence-building activities</strong> through group discussions, role plays, and micro-teaching.</li>
+<li><strong>Exposure to best practices</strong> in pedagogy for English-medium instruction.</li>
+</ul>
+</td>
+</tr>
+<tr>
+<td>2</td><td>Schools unable to address the unique learning needs and gaps of their educators thereby suffering with low academic results and reputation</td><td>CPD Course</td>
+<td><ul>
+<li>Addresses individual learning needs of teachers through customized modules</li>
+<li>Enhances teaching effectiveness and classroom engagement</li>
+<li>Boosts student academic performance across subjects</li>
+<li>Improves school reputation through consistent academic results</li>
+<li>Builds confidence and motivation among educators</li>
+<li>Reduces teacher turnover by supporting professional growth</li>
+<li>Keeps educators updated with modern teaching strategies</li>
+<li>Promotes a culture of continuous learning and excellence</li>
+</ul></td>
+</tr>
+
+</tbody>
+</table>
+<button class="signup-btn">SIGNUP NOW</button>
+</div>
+
+</div>
+
+<!-- Students Tab -->
+<div class="tab-pane fade" id="students" role="tabpanel" aria-labelledby="students-tab">
+<!-- Students Table -->
+<div class="table-card">
+<h3 class="table-title">STUDENTS</h3>
+<table>
+<thead>
+<tr>
+<th>#</th>
+<th>Key Challenges</th>
+<th>Hippocampus Academy Solution</th>
+<th>Your Advantage</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>Bright students underperforming in Grades 8–10 failing to secure 90% and above marks</td>
+<td>Sankalp-90<br><a href="https://www.youtube.com/watch?v=j3tXGcPXI_g&t=2s"><i style="color:red;font-size:20px;" class="bi bi-youtube"></i></a>
+</td><td><ul class="">
+<li>Sankalp90 is an exclusive program from Hippocampus School to help bright students 
+score 90% marks in Science and Math in their board examination. </li>
+<li>The program offers a refund guarantee to students if they fail to score 90% marks in their tenth board.</li>
+<li>The program is applicable for students of class 8<sup>th</sup> and 9<sup>th</sup></li>
+<li>The Sankalp90 program also lays a solid foundation for JEE and NEET examinations.</li>
+</ul>
+</td>
+</tr>
+<tr>
+<td>2</td><td>Students struggling with Engish subject fearing overall reduction in their marks</td><td>English For G-10 Exams</td><td><ul>
+<li>Improves understanding of grammar, vocabulary, and comprehension skills</li>
+<li>Builds confidence in answering both objective and descriptive English questions</li>
+<li>Reduces fear and anxiety around the English exam</li>
+<li>Provides focused practice aligned with G-10 exam patterns</li>
+<li>Helps improve overall academic performance by strengthening the weakest subject</li>
+<li>Offers tips and techniques to write better answers and score higher</li>
+<li>Creates a supportive learning environment for consistent progress</li>
+<li>Directly contributes to higher aggregate marks in board exams</li>
+</ul>
+</td>
+</tr>
+
+</tbody>
+</table>
+<button class="signup-btn">SIGNUP NOW</button>
+</div>
+</div>
+</div>
+</div>
+
+</section>
+<section class="cta-section py-0">
+<div class="container-fluid">
+<div class=" row align-items-center">    <!-- Left Image -->
+<div class="col-md-3 text-center">
+<img src="assets/img/hippo-logo.png" alt="CTA Image" class="cta-image img-fluid1">
+</div>
+<!-- Right Text + Button -->
+<div class="col-md-6 cta-content text-center">
+<h2 class="text-white">Empowering Schools. Inspiring Students.</h2>
+<p>Unlock your institution's full potential with tailored educational solutions designed to elevate learning, enhance engagement, and drive student success.</p>
+<button class="cta-btn d-none">Book A Free Call →</button>
+</div>
+
+<div class="col-md-3 text-center">
+<img src="assets/img/kkbc-2__1_-removebg-preview.png" alt="CTA Image" class="cta-image img-fluid">
+</div>
+</div>
+</section>
+<section class="testimonial-section">
+<h2 class="text-white">What Parents Say</h2>
+<div class="container">
+<div class=" row align-items-center">
+<div class="col-12">
+<div class="swiper testimonialSwiper">
+<div class="swiper-wrapper">
+
+<!-- Slide 1 -->
+<div class="swiper-slide testimonial-card">
+<h5>Excellent program!</h5>
+<div class="stars">★★★★★</div>
+<p>My daughter loves Early Steps Academy.</p>
+<p>I see her confidence grow, not only in speaking and thinking, but also in everyday activities.</p>
+<p>An excellent program! Highly recommend to all parents.</p>
+<div class="reviewer">
+<img src="https://i.imgur.com/v8aQK9m.png" alt="Kerly">
+<div class="reviewer-info">
+<strong>Kerly</strong><br>
+<small>Mom, USA</small>
+</div>
+</div>
+</div>
+
+<!-- Slide 2 -->
+<div class="swiper-slide testimonial-card">
+<h5>Truly Transformative</h5>
+<div class="stars">★★★★★</div>
+<p>My son enjoys every class and has become more articulate and curious.</p>
+<p>The learning experience is fun, engaging, and truly world-class.</p>
+<div class="reviewer">
+<img src="https://i.pravatar.cc/100?img=5" alt="Liam’s Dad">
+<div class="reviewer-info">
+<strong>Mark Evans</strong><br>
+<small>Dad, UK</small>
+</div>
+</div>
+</div>
+
+<!-- Slide 3 -->
+<div class="swiper-slide testimonial-card">
+<h5>Great Support!</h5>
+<div class="stars">★★★★★</div>
+<p>The teachers are very supportive and responsive to our questions.</p>
+<p>We’ve seen a big change in our child’s speaking confidence and curiosity.</p>
+<div class="reviewer">
+<img src="https://i.pravatar.cc/100?img=12" alt="Sophie’s Mom">
+<div class="reviewer-info">
+<strong>Priya Nair</strong><br>
+<small>Mom, India</small>
+</div>
+</div>
+</div>
+
+</div>
+
+<!-- Pagination -->
+<div class="swiper-pagination"></div>
+</div></div></div></div>
+</section>
+
+<section class="page-footer py-5" style="background-color: #fcd84e;">
+<div class="container">
+<div class="row content mbr-white">
+
+<!-- Logo & Links -->
+<div class="col-md-4 col-sm-12 foot-logo text-md-start text-center">
+<div class="mb-3 img-logo">
+<img src="assets/img/hippo-logo.png" alt="Hippo Logo" style="height: 6rem; width: auto;">
+</div>
+<p class="mbr-text mbr-fonts-style mbr-links-column display-7">
+<a href="https://play.google.com/store/apps/details?id=com.edmatix.parent.hlc&hl=en-IN" class="text-primary d-block" target="_blank">Hippocampus Parent App</a>
+<a href="https://hippocampus.in/hippocampus-main/our-schools/" target="_blank" class="text-primary d-block">Schools</a>
+<a href="https://hippocampus.in/hippocampus-main/about/" target="_blank" class="text-primary d-block">About Us</a>
+<a href="https://hippocampus.in/hippocampus-main/blogs/" target="_blank" class="text-primary d-block">Blogs</a>
+</p>
+</div>
+
+<!-- Address & Contact -->
+<div class="col-md-4 col-sm-12 mt-4 mt-md-0">
+<p class="foot-title fw-bold mb-2" style="color: #351c75;">Address</p>
+<p class="foot-text" style="color: #351c75;">
+525, 16th Main Rd, Koramangala 3 Block,<br>
+Koramangala, Bengaluru, Karnataka 560034
+</p>
+<p class="foot-title fw-bold mb-2 mt-4" style="color: #351c75;">Contacts</p>
+<p class="foot-text" style="color: #351c75;">
+Email: support@hippocampus.in<br>
+Phone: +91 63669 68336
+</p>
+</div>
+
+<!-- Newsletter & Social -->
+<div class="col-md-4 col-sm-12 mt-4 mt-md-0">    
+<p class="foot-title fw-bold mb-2" style="color: #351c75;">Connect With Us</p>
+<div class="d-flex gap-3 social-list">
+<a href="https://www.facebook.com/hippocampuslearningcentres/" target="_blank" class="text-dark  hover-opacity-100">
+<i class="bi bi-facebook fs-5" style="color: #351c75;"></i>
+</a>
+<a href="https://www.instagram.com/hippocampuslearningcentres/" target="_blank" class="text-dark  hover-opacity-100">
+<i class="bi bi-instagram fs-5" style="color: #351c75;"></i>
+</a>
+<a href="https://www.youtube.com/@hippocampuslearningcentres7087" target="_blank" class="text-dark  hover-opacity-100">
+<i class="bi bi-youtube fs-5" style="color: #351c75;"></i>
+</a>
+<a href="https://in.linkedin.com/company/hippocampus-learning-centres" target="_blank" class="text-dark  hover-opacity-100">
+<i class="bi bi-linkedin fs-5" style="color: #351c75;"></i>
+</a>
+</div>
+</div>
+
+</div>
+</div>
+</section>
+
+
+<!-- ======= Footer ======= -->
+<section class="footer7 cid-sFGSOnwtIp" once="footers" id="footer7-8"> 
+<div class="container">
+<div class="media-container-row text-center text-white">
+<div class="col-12">
+<p class="mbr-text mb-0 mbr-fonts-style display-7 animate__animated animate__delay-1s animate__fadeInUp">
+© Copyright 2025 Hippocampus Learning Centres Private Limited - All Rights Reserved
+</p>
+</div>
+</div>
+</div>
+</section>
+<!-- End Footer -->
+
+
+
+<!-- End Footer -->
+<a href="#" class="scroll-top d-flex align-items-center justify-content-center"><i class="bi bi-arrow-up-short"></i></a>
+
+<!---new loader--->
+<div id="loading" style="display:none;">
+<div class="loader"></div>
+</div>
+<!---new loader--->
+<!-- Vendor JS Files -->
+<script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+<script src="assets/vendor/aos/aos.js"></script>
+<script src="assets/vendor/glightbox/js/glightbox.min.js"></script>
+<script src="assets/vendor/swiper/swiper-bundle.min.js"></script>
+<script src="assets/vendor/isotope-layout/isotope.pkgd.min.js"></script>
+<script src="https://ajax.googleapis.com/ajax/libs/jquery/2.1.3/jquery.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/owl.carousel.min.js"></script>
+<!-- Template Main JS File -->
+<script src="assets/js/main.js"></script>
+
+
+
+<link rel="stylesheet" href="//cdnjs.cloudflare.com/ajax/libs/jquery.bootstrapvalidator/0.5.2/css/bootstrapValidator.min.css"/>
+<script type="text/javascript" src="//cdnjs.cloudflare.com/ajax/libs/jquery.bootstrapvalidator/0.5.2/js/bootstrapValidator.min.js"></script>
+
+<script>
+// For client-swiper (autoplay scrolling logos etc.)
+const clientSwiper = new Swiper('.client-swiper', {
+spaceBetween: 20,
+loop: true,
+freeMode: true,
+speed: 4000,
+autoplay: {
+delay: 0,
+disableOnInteraction: false,
+},
+breakpoints: {
+0: {
+slidesPerView: 2,
+},
+576: {
+slidesPerView: 3,
+},
+768: {
+slidesPerView: 4,
+},
+992: {
+slidesPerView: 5,
+},
+1200: {
+slidesPerView: 6,
+},
+},
+freeModeMomentum: false,
+grabCursor: true,
+});
+</script>
+<script>
+var swipers = new Swiper(".testimonialSwiper", {
+effect: "coverflow",
+grabCursor: true,
+centeredSlides: true,
+loop: true,
+autoplay: true,
+slidesPerView: "auto",
+coverflowEffect: {
+rotate: 20,
+stretch: 0,
+depth: 150,
+modifier: 2,
+slideShadows: false,
+},
+pagination: {
+el: ".swiper-pagination",
+clickable: true,
+},
+});
+</script>
+
+<!-- Modal: Teachers Training (Online) -->
+<div class="modal fade" id="modalTrainingOnline" tabindex="-1" aria-hidden="true">
+<div class="modal-dialog modal-dialog-centered">
+<div class="modal-content rounded-4 shadow p-4 position-relative border-0" style="max-width: 420px;background-color:#e1e1e1">
+<div class="offer-badge"><img src="assets/img/offer.png" width="100px" alt="Special Offer"></div>
+<button type="button" class="btn-close position-absolute top-0 end-0 m-3" data-bs-dismiss="modal" aria-label="Close"></button>
+<div class="modal-body p-0 text-center">
+<h5 class="fw-bold mb-2">Access Online Training</h5>
+<p class="text-muted small mb-4">Join LNS+ recorded workshops and enhance your teaching skills today.</p>
+<form class="px-3">
+<input type="text" class="form-control rounded-pill mb-2" placeholder="Your Name" required>
+<input type="email" class="form-control rounded-pill mb-2" placeholder="Your Email" required>
+<input type="tel" class="form-control rounded-pill mb-2" placeholder="Your Mobile" required>
+<input type="text" class="form-control rounded-pill mb-2" placeholder="School Name">
+<textarea class="form-control rounded-3 mb-2" rows="2" placeholder="Your Interest / Query"></textarea>
+<select class="form-select rounded-pill mb-3">
+<option selected disabled>Select a Module</option>
+<option>English Pedagogy</option>
+<option>STEM Workshop</option>
+<option>Assessment Skills</option>
+</select>
+<button type="submit" class="btn btn-model w-100 rounded-pill fw-semibold">Sign Up</button>
+</form>
+</div>
+</div>
+</div>
+</div>
+<!-- Modal: Teachers Training (In-School) -->
+<div class="modal fade" id="modalTrainingSchool" tabindex="-1" aria-hidden="true">
+<div class="modal-dialog modal-dialog-centered">
+<div class="modal-content rounded-4 shadow p-4 position-relative border-0" style="max-width: 420px;background-color:#e1e1e1">
+<div class="offer-badge"><img src="assets/img/offer.png" width="100px" alt="Special Offer"></div>
+<button type="button" class="btn-close position-absolute top-0 end-0 m-3" data-bs-dismiss="modal" aria-label="Close"></button>
+<div class="modal-body p-0 text-center">
+<h5 class="fw-bold mb-2">On-Site Teacher Mentoring</h5>
+<p class="text-muted small mb-4">Empower your teachers with hands-on training right at your school campus.</p>
+<form class="px-3">
+<input type="text" class="form-control rounded-pill mb-2" placeholder="Your Name" required>
+<input type="email" class="form-control rounded-pill mb-2" placeholder="Your Email" required>
+<input type="tel" class="form-control rounded-pill mb-2" placeholder="Your Mobile" required>
+<input type="text" class="form-control rounded-pill mb-2" placeholder="School Name">
+<textarea class="form-control rounded-3 mb-2" rows="2" placeholder="Your Requirement"></textarea>
+<select class="form-select rounded-pill mb-3">
+<option selected disabled>Select Service</option>
+<option>1-Day Workshop</option>
+<option>Monthly Mentorship</option>
+<option>Annual Plan</option>
+</select>
+<button type="submit" class="btn btn-model w-100 rounded-pill fw-semibold">Talk to Expert</button>
+</form>
+</div>
+</div>
+</div>
+</div>
+<!-- Modal: Students Courses (Online) -->
+<div class="modal fade" id="modalStudentCourses" tabindex="-1" aria-hidden="true">
+<div class="modal-dialog modal-dialog-centered">
+<div class="modal-content rounded-4 shadow p-4 position-relative border-0" style="max-width: 420px;background-color:#e1e1e1">
+<div class="offer-badge"><img src="assets/img/offer.png" width="100px" alt="Special Offer"></div>
+<button type="button" class="btn-close position-absolute top-0 end-0 m-3" data-bs-dismiss="modal" aria-label="Close"></button>
+<div class="modal-body p-0 text-center">
+<h5 class="fw-bold mb-2">Enroll in Student Courses</h5>
+<p class="text-muted small mb-4">Interactive online classes in STEM, English, and Logical Reasoning for Grades 1–6.</p>
+<form class="px-3">
+<input type="text" class="form-control rounded-pill mb-2" placeholder="Parent's Name" required>
+<input type="email" class="form-control rounded-pill mb-2" placeholder="Email ID" required>
+<input type="tel" class="form-control rounded-pill mb-2" placeholder="Contact Number" required>
+<input type="text" class="form-control rounded-pill mb-2" placeholder="Student Name & Grade">
+<textarea class="form-control rounded-3 mb-2" rows="2" placeholder="Subject of Interest"></textarea>
+<select class="form-select rounded-pill mb-3">
+<option selected disabled>Select a Course</option>
+<option>STEM Kit + Online</option>
+<option>English Fluency</option>
+<option>Logic Booster</option>
+</select>
+<button type="submit" class="btn btn-model w-100 rounded-pill fw-semibold">Enroll Now</button>
+</form>
+</div>
+</div>
+</div>
+</div>
+<!-- Modal: Strategies for Schools (Online) -->
+<div class="modal fade" id="modalStrategies" tabindex="-1" aria-hidden="true">
+<div class="modal-dialog modal-dialog-centered">
+<div class="modal-content rounded-4 shadow p-4 position-relative border-0" style="max-width: 420px;background-color:#e1e1e1">
+<div class="offer-badge"><img src="assets/img/offer.png" width="100px" alt="Special Offer"></div>
+<button type="button" class="btn-close position-absolute top-0 end-0 m-3" data-bs-dismiss="modal" aria-label="Close"></button>
+<div class="modal-body p-0 text-center">
+<h5 class="fw-bold mb-2">Strategic Planning Support</h5>
+<p class="text-muted small mb-4">Custom strategies for academic growth, assessments, and operations management.</p>
+<form class="px-3">
+<input type="text" class="form-control rounded-pill mb-2" placeholder="Your Name" required>
+<input type="email" class="form-control rounded-pill mb-2" placeholder="Your Email" required>
+<input type="tel" class="form-control rounded-pill mb-2" placeholder="Your Mobile" required>
+<input type="text" class="form-control rounded-pill mb-2" placeholder="School Name">
+<textarea class="form-control rounded-3 mb-2" rows="2" placeholder="Mention Specific Support Need"></textarea>
+<select class="form-select rounded-pill mb-3">
+<option selected disabled>Select a Strategy</option>
+<option>Academic Planning</option>
+<option>School Branding</option>
+<option>Assessment Strategy</option>
+</select>
+<button type="submit" class="btn btn-model w-100 rounded-pill fw-semibold">Enroll Today</button>
+</form>
+</div>
+</div>
+</div>
+</div>
+<!-- Modal: Booksets for Purchase -->
+<div class="modal fade" id="modalBooksets" tabindex="-1" aria-hidden="true">
+<div class="modal-dialog modal-dialog-centered">
+<div class="modal-content rounded-4 shadow p-4 position-relative border-0" style="max-width: 420px;background-color:#e1e1e1">
+<div class="offer-badge"><img src="assets/img/offer.png" width="100px" alt="Special Offer"></div>
+<button type="button" class="btn-close position-absolute top-0 end-0 m-3" data-bs-dismiss="modal" aria-label="Close"></button>
+<div class="modal-body p-0 text-center">
+<h5 class="fw-bold mb-2">Order Complete Booksets</h5>
+<p class="text-muted small mb-4">Get complete academic kits at special prices. Available for all grades.</p>
+<form class="px-3">
+<input type="text" class="form-control rounded-pill mb-2" placeholder="Your Name" required>
+<input type="email" class="form-control rounded-pill mb-2" placeholder="Your Email" required>
+<input type="tel" class="form-control rounded-pill mb-2" placeholder="Contact Number" required>
+<input type="text" class="form-control rounded-pill mb-2" placeholder="School Name">
+<textarea class="form-control rounded-3 mb-2" rows="2" placeholder="Subjects / Grades Required"></textarea>
+<select class="form-select rounded-pill mb-3">
+<option selected disabled>Select Bookset</option>
+<option>Grade 1–3 Kit</option>
+<option>Grade 4–6 Kit</option>
+<option>Customized Bundle</option>
+</select>
+<button type="submit" class="btn btn-model w-100 rounded-pill fw-semibold">Buy Now</button>
+</form>
+</div>
+</div>
+</div>
+</div>
+
+<!-- PDF Download Modal -->
+<div class="modal fade" id="pdfPromoModal" tabindex="-1" aria-hidden="true">
+<div class="modal-dialog modal-dialog-centered">
+<div class="modal-content pdf-modal-content">
+<div class="offer-badge"><img src="assets/img/offer.png" width="100px" alt="Special Offer"></div>
+<!-- Close Button -->
+<button type="button" class="btn-close position-absolute top-0 end-0 m-3" data-bs-dismiss="modal" aria-label="Close"></button>
+
+<!-- Icon Circle -->
+<div class="pdf-modal-icon">
+<i class="bi bi-file-earmark-arrow-down-fill"></i>
+</div>
+
+<div class="modal-body">
+<h5 class="pdf-modal-title">C-TIES Program</h5>
+<p class="pdf-modal-subtext text-white">
+Schools struggling with undertrained English teachers which then hinder students' grades and skill development.
+</p>
+
+<a href="assets/img/C_TIES.pdf" target="_blank" class="pdf-download-btn">
+DOWNLOAD PDF <i class="bi bi-download ms-1"></i>
+</a>
+</div>
+</div>
+</div>
+</div>
+
+
+<!-- Modal -->
+<!-- Modal -->
+<div class="modal fade" id="teacherTrainingModal" tabindex="-1" aria-hidden="true">
+<div class="modal-dialog modal-lg modal-dialog-centered">
+<div class="modal-content">
+<div class="offer-badge"><img src="assets/img/hippo-logo.png" width="80px" alt="Special Offer"></div>
+
+<!-- Close Button -->
+<button type="button" class="btn-close position-absolute top-0 end-0 m-3" data-bs-dismiss="modal" aria-label="Close"></button>
+
+<div class="modal-body p-0">
+<div class="row g-0">
+
+<!-- Sidebar (desktop) -->
+<div class="col-md-3 d-none d-md-block bg-lightss p-4">
+<h5 class="fw-bold text-dark mb-4 mt-4">Steps</h5>
+<ul class="list-unstyled step-sidebar mb-0" id="trainingFormSidebar">
+<li class="mb-3 active"><span class="ps-2">Program Info</span></li>
+<li class="mb-3"><span class="ps-2">Enrollment Form</span></li>
+</ul>
+</div>
+
+<!-- Mobile progress -->
+<div class="col-12 d-md-none px-4 pt-4">
+<div class="progress" style="height:8px;">
+<div id="mobileProgress" class="progress-bar" style="width:50%;"></div>
+</div>
+</div>
+
+<!-- Form -->
+<div class="col-md-9 p-4">
+<h3 class="mb-4 text-center fw-bold">🎓 Teacher Training Program</h3>
+
+<form id="teacherTrainingForm">
+
+<!-- STEP 1 -->
+<div class="form-step active">
+<h5 class="fw-semibold mb-3">What we cover</h5>
+<ul>
+<li>Subjects, Pedagogy, Classroom practice, Actual classroom performance, Interviews</li>
+<li>Separate modules for KG, G1–2, G3–5, G6–8, G9–10 with subject specialization</li>
+</ul>
+
+<h6 class="fw-semibold mt-4">Program Timeline</h6>
+<p>6 months online / 2 sessions of 1 hour each per week</p>
+
+<h6 class="fw-semibold mt-3">Program Fee</h6>
+<p>Rs 2000/- per teacher</p>
+</div>
+
+<!-- STEP 2 -->
+<div class="form-step">
+
+<div class="row g-3">
+<div class="col-md-12"><input type="text" class="form-control rounded-pill" name="school_name" placeholder="Your School Name" required></div>
+<div class="col-md-12"><input type="url" class="form-control rounded-pill" name="school_url" placeholder="School Website URL"></div>
+<div class="col-md-12"><input type="text" class="form-control rounded-pill" name="school_location" placeholder="School Location" required></div>
+
+<div class="col-md-12"><input type="text" class="form-control rounded-pill" name="name" placeholder="Your Name" required></div>
+<div class="col-md-12"><input type="email" class="form-control rounded-pill" name="email" placeholder="Your Email ID" required></div>
+<div class="col-md-12"><input type="tel" class="form-control rounded-pill" name="mobile" placeholder="Your Mobile No." required></div>
+
+<div class="col-md-12">
+<label class="fw-semibold mb-2">How many teachers would you like to enroll?</label>
+<div class="d-flex flex-wrap gap-3">
+<label><input type="radio" name="teachers_count" value="<5" required> &lt; 5</label>
+<label><input type="radio" name="teachers_count" value="6–12"> 6 to 12</label>
+<label><input type="radio" name="teachers_count" value="13–20"> 13 to 20</label>
+<label><input type="radio" name="teachers_count" value=">20"> &gt; 20</label>
+</div>
+</div>
+</div>
+</div>
+
+<!-- Nav Buttons -->
+<div class="d-flex justify-content-between mt-4">
+<!-- Left side -->
+<div>
+<button type="button" class="btn btn-outline-secondary prevBtn11" id="prevBtn">Back</button>
+</div>
+
+<!-- Right side -->
+<div>
+<button type="button" class="btn btn-primary nextBtn11" id="nextBtn">Next</button>
+<button type="submit" class="btn btn-success submitBtn11 d-none" id="submitBtn">Submit</button>
+</div>
+</div>
+
+</form>
+</div>
+
+</div>
+</div>
+</div>
+</div>
+</div>
+
+
+
+
+
+
+
+
+<!-- Modal: Survey starts-->
+<div class="modal fade" id="modalSurvey" tabindex="-1" aria-hidden="true">
+  <div class="modal-dialog modal-dialog-centered modal-lg"> <!-- modal-lg for bigger width -->
+    <div class="modal-content rounded-4 shadow p-4 position-relative border-0" style="background-color:#e1e1e1">
+	
+	
+	<div class="offer-badge"><img src="assets/img/hippo-logo.png" width="80px" alt="Special Offer"></div>
+
+
+
+
+      <button type="button" class="btn-close position-absolute top-0 end-0 m-3" data-bs-dismiss="modal" aria-label="Close"></button>
+      <div class="modal-body p-0">
+        
+		
+		
+		
+        
+		
+{% set sortedQuestions = (home.questions | sort(attribute='createdAt')) %}	
+
+<form id="surveyForm" data-survey-id="1">
+  {% for q in sortedQuestions %}
+    {% set q_index = loop.index0 + 1 %}
+    <fieldset class="question-step" data-step="{{ loop.index0 }}" {% if loop.index0 > 0 %}style="display:none;"{% endif %}>
+	  <div class="d-flex align-items-center mb-2 mt-3 pb-2 ms-4">
+		<h5 class="fw-bold mb-0">{{ q.heading }}</h5>
+		<small class="ms-auto me-md-5 me-1 text-muted" style="width: 65px;">{{q_index}} of {{ sortedQuestions|length }}</small>
+	  </div>
+
+
+	  <p class="mt-4">{{q_index}}. {{ q.text }}</p>
+	 <div class="form-group d-flex flex-row flex-wrap gap-3">
+	  
+	  <div class="d-flex flex-wrap gap-3">
+	  <input type="hidden" name="q_question[{{ q_index }}]" value="{{ q.text }}">
+	  {% for opt in q.options %}
+		
+                <label class="btn btn-outline-primary rounded-pill px-4 py-2 text-black survey-radio-btn">
+				  
+                  <input class="form-check-input visually-hidden" type="radio" name="q_answer[{{ q_index }}]" id="q{{ q_index }}_{{ loop.index }}" value="{{ opt.value }}" onclick="$('#nextSurveyBtn').click();"> {{ opt.label }}
+                </label>
+                
+              
+			  
+			  
+	  {% endfor %}
+	  </div>
+	</div>
+
+	   
+	   
+    </fieldset>
+  {% endfor %}
+
+  <!-- Final simple form step -->
+  <fieldset class="question-step" data-step="{{ home.questions|length }}" style="display:none;">
+    <legend class="ms-5">Your Contact Details</legend>
+    
+	
+	
+	<div class="row g-3">
+	  <div class="col-md-6"><input type="text" class="form-control" name="name" placeholder="Full Name" required></div>
+	  <div class="col-md-6"><input type="email" class="form-control" name="email" placeholder="Email" required></div>
+	  <div class="col-md-6"><input type="tel" class="form-control" name="mobile" placeholder="Mobile" required></div>
+	  <div class="col-12"><textarea class="form-control" name="comments" rows="3" placeholder="Comments (optional)"></textarea></div>
+	</div>
+	
+	
+  </fieldset>
+
+<div id="navigationButtons" class="mt-5 d-flex justify-content-between">
+  <!-- Use visibility:hidden instead of display:none -->
+  <button type="button" id="prevSurveyBtn" class="survey-previous-button" style="visibility:hidden;">Previous</button>
+  <div>
+    <button type="button" id="nextSurveyBtn" class="survey-next-button d-none" disabled>Next</button>
+    <button type="submit" id="submitSurveyBtn" class="btn-hippo" style="display:none;" disabled>Submit</button>
+  </div>
+</div>
+
+
+</form>
+
+
+
+
+</div>
+</div>
+</div>
+</div>
+<!-- Modal: Survey ends-->
+
+
+
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+const steps = document.querySelectorAll("#teacherTrainingForm .form-step");
+const nextBtn = document.getElementById("nextBtn");
+const prevBtn = document.getElementById("prevBtn");
+const submitBtn = document.getElementById("submitBtn");
+const sidebarItems = document.querySelectorAll("#trainingFormSidebar li");
+const mobileProgress = document.getElementById("mobileProgress");
+
+let currentStep = 0;
+
+function showStep(step) {
+steps.forEach((s, i) => s.classList.toggle("active", i === step));
+sidebarItems.forEach((item, i) => item.classList.toggle("active", i === step));
+
+// Mobile progress
+mobileProgress.style.width = ((step + 1) / steps.length) * 100 + "%";
+
+// Back button
+prevBtn.style.display = step === 0 ? "none" : "inline-block";
+
+// Toggle Next / Submit
+if (step === steps.length - 1) {
+nextBtn.classList.add("d-none");
+submitBtn.classList.remove("d-none");
+} else {
+nextBtn.classList.remove("d-none");
+submitBtn.classList.add("d-none");
+}
+}
+
+// Next button
+nextBtn.addEventListener("click", () => {
+if (currentStep < steps.length - 1) {
+currentStep++;
+showStep(currentStep);
+}
+});
+
+// Back button
+prevBtn.addEventListener("click", () => {
+if (currentStep > 0) {
+currentStep--;
+showStep(currentStep);
+}
+});
+
+// Form submit
+document.getElementById("teacherTrainingForm").addEventListener("submit", function (e) {
+e.preventDefault();
+alert("✅ Form submitted successfully!");
+// 👉 here you can send data via AJAX or connect to backend
+});
+
+// Init
+showStep(currentStep);
+});
+</script>
+<script src="assets/js/jquery.nice-select.min.js"></script>
+<script src="assets/js/survey-stepper.js" defer></script>
+<script src="assets/js/contactus.js" defer></script>
+<script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+
+
+
+<script>
+  // Show selected button visually
+  const buttons = document.querySelectorAll('.survey-radio-btn');
+  buttons.forEach(btn => {
+    btn.addEventListener('click', () => {
+      buttons.forEach(b => b.classList.remove('active'));
+      btn.classList.add('active');
+    });
+  });
+</script>
+
+<script>
+$(document).ready(function() {
+    $('#requirement_niceselect').niceSelect();
+	// Sync hidden input with Nice Select value and revalidate
+    $('#requirement_niceselect').on('change', function() {
+        var value = $(this).val();
+        $('#requirement').val(value);
+
+        // Revalidate hidden field
+        $('#contactus_form')
+            .data('bootstrapValidator')
+            .updateStatus('requirement', 'NOT_VALIDATED')
+            .validateField('requirement');
+    });
+
+
+   });
+</script>
